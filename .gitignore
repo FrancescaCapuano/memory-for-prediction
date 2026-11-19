@@ -1,0 +1,15 @@
+# Generated analysis results
+psycholinguistic-phenomena/results/
+
+# Python virtual environments
+.venv/
+.venv311/
+venv/
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Original data
+psycholinguistic-phenomena/data/items_gesamt_exp aber_doch_Listenverteilung.csv
