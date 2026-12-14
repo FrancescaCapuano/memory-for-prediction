@@ -1,0 +1,577 @@
+﻿item;list;item_number_original;list_partial;condition;statement;denial;question;answer_A;answer_B;correct_answer
+1;A;1;AJ;xad;Klaus, den übrigens Paul morgen treffen will, will nach England auswandern.;Er will nach Australien ziehen.;Will Klaus laut dem ersten Satz nach Irland auswandern?;Ja.;Nein.;B
+2;A;2;AJ;ynb;Alexa will Petra, die übrigens ein Baumhaus bauen will, bei einer Verkehrskontrolle anhalten.;Sie will einen Apfelbaum pflanzen.;Will Alexa laut dem ersten Satz eine Verkehrskontrolle durchführen?;Ja.;Nein.;A
+3;A;3;AJ;yab;Markus will Luis, der übrigens den Rektorposten übernehmen will, vom Flughafen abholen.;Er will Luis ein Taxi schicken.;Will Luis laut dem ersten Satz die Leitung eines Krankenhauses übernehmen?;Ja.;Nein.;B
+4;A;4;AJ;ynd;Clara will Sabrina, die übrigens ein Schloss erwerben will, am Vormittag besuchen.;Sie will eine Villa kaufen.;Will Clara laut dem ersten Satz Sabrina am Vormittag besuchen?;Ja.;Nein.;A
+5;A;5;AJ;yad;Frederik will Ben, der übrigens einen Bausparvertrag abschließen will, beim Schulfest loben.;Er will Ben kritisieren.;Hat Ben ein Haus gekauft?;Ja.;Nein.;B
+6;A;6;AJ;xnb;Nina, die übrigens Ines für Karneval schminken will, will einen Sportwagen kaufen.;Sie will Nina frisieren.;Will Ines laut dem ersten Satz jemanden für Karneval zurechtmachen?;Ja.;Nein.;A
+7;A;7;AJ;xab;Basti, den übrigens Tom nächsten Sommer heiraten will, will Moderator werden.;Er will eine Pflegeausbildung anfangen.;Will Basti laut dem ersten Satz Schauspieler werden?;Ja.;Nein.;B
+8;A;8;AJ;xnd;Anabel, die übrigens Paulina als Buchhalterin einstellen will, will eine Reise nach Indien machen.;Sie will Anabel eine Absage schicken.;Kann Paulina Arbeitsplätze vergeben?;Ja.;Nein.;A
+9;A;9;AJ;xad;Dominik, den übrigens Justus beim Fußballspiel anfeuern will, will mit Delfinen schwimmen.;Er will Wale beobachten.;Will Dominik laut dem ersten Satz mit Haien schwimmen?;Ja.;Nein.;B
+10;A;10;AJ;ynb;Julia will Lilli, die übrigens Bürgermeisterin werden will, als Handwerkerin empfehlen.;Sie will im Gemeinderat bleiben.;Will Julia laut dem ersten Satz eine Handwerkerin empfehlen?;Ja.;Nein.;A
+11;A;11;AJ;yab;Martin will Moritz, der übrigens auf die Malediven fliegen will, vor einer Prüfung beruhigen.;Er will Moritz unter Druck setzen.;Will Moritz laut dem ersten Satz nach Mallorca fliegen?;Ja.;Nein.;B
+12;A;12;AJ;ynd;Hanna will Natascha, die übrigens eine Doktorarbeit schreiben will, beim Krafttraining unterstützen.;Sie will einen Roman veröffentlichen.;Will Hanna laut dem ersten Satz jemandem beim Krafttraining helfen?;Ja.;Nein.;A
+13;A;13;AJ;yad;Kai will Ingo, der übrigens eine Vase töpfern will, durch eine Burg führen.;Er will Ingo nur den Burghof zeigen.;Will Ingo eine Tasse töpfern?;Ja.;Nein.;B
+14;A;14;AJ;xnb;Lea, die übrigens Lisa im Atelier fotografieren will, will ein Museum besuchen.;Sie will Lea malen.;Will Lisa laut dem ersten Satz im Atelier fotografieren?;Ja.;Nein.;A
+15;A;15;AJ;xab;Simon, den übrigens Lukas nächste Woche befördern will, will einen Pullover stricken.;Er will einen Schal häkeln.;Will Simon laut dem ersten Satz eine Jacke stricken?;Ja.;Nein.;B
+16;A;16;AJ;xnd;Paula, die übrigens Karla zur Geburtstagsfeier einladen will, will eine Kunstausstellung organisieren.;Sie will Paula ausladen.;Will Karla laut dem ersten Satz Paula zu einer Geburtstagsfeier einladen?;Ja.;Nein.;A
+17;A;17;AJ;xad;Peter, den übrigens Tom beim Klassenlehrer verpetzen will, will eine Halskette basteln.;Er will Ohrringe anfertigen.;Will Peter ein Armband kaufen?;Ja.;Nein.;B
+18;A;18;AJ;ynb;Emily will Simone, die übrigens ein Theaterstück inszenieren will, beim Wettrennen anspornen.;Sie will eine Fernsehsendung drehen.;Will Emily laut dem ersten Satz jemanden bei einem Wettrennen anspornen?;Ja.;Nein.;A
+19;A;19;AJ;yab;Jonas will Till, der übrigens aus Argentinien zurückkommen will, beim Vereinsfest öffentlich loben.;Er will Till öffentlich kritisieren.;Will Till laut dem ersten Satz aus Brasilien zurückkommen?;Ja.;Nein.;B
+20;A;20;AJ;ynd;Luisa will Maria, die übrigens einen Oldtimer ersteigern will, auf der Arbeit kritisieren.;Sie will ein Segelboot mieten.;Hat Luisa eine Arbeitsstelle?;Ja.;Nein.;A
+21;A;21;AJ;yad;Andreas will Tim, der übrigens einen Berg besteigen will, am Mittwoch mit einem Geschenk überraschen.;Er will Tim einen Streich spielen.;Will Tim laut dem ersten Satz einen Marathon laufen?;Ja.;Nein.;B
+22;A;22;AJ;xnb;Jana, die übrigens Sonja im Urlaub necken will, will eine Oper komponieren.;Sie will Jana umgarnen.;Will Sonja laut dem ersten Satz Jana im Urlaub necken?;Ja.;Nein.;A
+23;A;23;AJ;xab;Rolf, den übrigens Karl zur Abschlussfeier begleiten will, will an einem Gesangswettbewerb teilnehmen.;Er will in der Jury sitzen.;Ist Rolf Teil eines Reitturniers?;Ja.;Nein.;B
+24;A;24;AJ;xnd;Sonja, die übrigens Cindy während eines Vortrags unterbrechen will, will eine Modelkarriere beginnen.;Sie will Sonja ausreden lassen.;Will Cindy laut dem ersten Satz Sonja während eines Vortrags unterbrechen?;Ja.;Nein.;A
+25;A;1;AR;vp;Ruckzuck hat Luisa ein Gedicht vorgetragen.;Nein, das stimmt nicht, es war doch nicht ruckzuck.;Hat Luisa ein Lied vorgesungen?;Ja.;Nein. ;B
+26;A;2;AR;mi;Elda hat holterdipolter eine Kiste abgestellt.;Ja, das stimmt, aber es war doch nicht holterdipolter.;Hat Elda eine Kiste platziert?;Ja.;Nein. ;A
+27;A;3;AR;mp;Anouk hat hopplahopp ein  Zelt abgebaut.;Nein, das stimmt nicht, es war doch nicht hopplahopp.;Hat Anouk das Zelt aufgebaut?;Ja.;Nein. ;B
+28;A;4;AR;vi;Husch husch hat Lotta ein Gericht gekocht.;Ja, das stimmt, aber es war doch nicht husch husch.;Hat Lotta gekocht?;Ja.;Nein. ;A
+29;A;5;AR;vp;Rums hat Nina eine Tür zugeworfen.;Nein, das stimmt nicht, es war doch nicht rums.;Hat Nina ein Fenster geschlossen?;Ja.;Nein. ;B
+30;A;6;AR;mi;Beate hat zappzarapp einen Schokoriegel eingesteckt.;Ja, das stimmt, aber es war doch nicht  zappzarapp.;Hat Beate einen Schokoriegel genommen?;Ja.;Nein. ;A
+31;A;7;AR;mp;Celine hat tipp tapp ein Haus verlassen.;Nein, das stimmt nicht, es war doch nicht tipp tapp.;Hat Celine die Gartenhütte verlassen?;Ja.;Nein. ;B
+32;A;8;AR;vi;Zack hat Kathrin ein Seil losgelassen.;Ja, das stimmt, aber es war doch nicht zack.;Hat Kathrin ein Seil benutzt?;Ja.;Nein. ;A
+33;A;9;AR;vp;Ruckzuck hat Luis ein Rätsel gelöst.;Nein, das stimmt nicht, es war doch nicht ruckzuck.;Hat Luis Tetris gespielt?;Ja.;Nein. ;B
+34;A;10;AR;mi;Max hat holterdipolter einen Schrank aufgebaut.;Ja, das stimmt, aber es war doch nicht holterdipolter.;Hat Max einen Schrank aufgebaut?;Ja.;Nein. ;A
+35;A;11;AR;mp;Torben hat hopplahopp eine Decke aufgehängt.;Nein, das stimmt nicht, es war doch nicht hopplahopp.;Hat Torben Wäsche gefaltet?;Ja.;Nein. ;B
+36;A;12;AR;vi;Husch husch hat Nico eine Hausaufgabe gemacht.;Ja, das stimmt, aber es war doch nicht husch husch.;Hat Nico eine Hausaufgabe gemacht?;Ja.;Nein. ;A
+37;A;13;AR;vp;Rums hat Tom ein Garagentor geschlossen.;Nein, das stimmt nicht, es war doch nicht rums.;Hat Tom die Garage offen gelassen?;Ja.;Nein. ;B
+38;A;14;AR;mi;Lukas hat zappzarapp ein Geschenk mitgenommen.;Ja, das stimmt, aber es war doch nicht  zappzarapp.;Hat Lukas ein Geschenk mitgenommen?;Ja.;Nein. ;A
+39;A;15;AR;mp;Finn hat tipp tapp einen Flur durchquert.;Nein, das stimmt nicht, es war doch nicht tipp tapp.;Hat Finn einen Wald durchquert?;Ja.;Nein. ;B
+40;A;16;AR;vi;Zack hat Peter einen Vorhang aufgezogen.;Ja, das stimmt, aber es war doch nicht zack.;Hat Peter den Vorhang geöffnet?;Ja.;Nein. ;A
+41;A;17;AR;vp;Ruckzuck hat Nadine ein T-Shirt zusammengelegt.;Nein, das stimmt nicht, es war doch nicht ruckzuck.;Hat Nadine Hosen zusammengelegt?;Ja.;Nein. ;B
+42;A;18;AR;mi;Erik hat holterdipolter einen Fensterladen  verriegelt.;Ja, das stimmt, aber es war doch nicht holterdipolter.;Hat Erik den Fensterladen verriegelt?;Ja.;Nein. ;A
+43;A;19;AR;mp;Meike hat hopplahopp ein Zimmer aufgeräumt.;Nein, das stimmt nicht, es war doch nicht hopplahopp.;Hat Meike ein Zimmer gemietet?;Ja.;Nein. ;B
+44;A;20;AR;vi;Husch husch hat Elias ein Souvenir eingepackt.;Ja, das stimmt, aber es war doch nicht husch husch.;Hat Elias ein Souvenir eingepackt?;Ja.;Nein. ;A
+45;A;21;AR;vp;Rums hat Maria eine Box abgesetzt.;Nein, das stimmt nicht, es war doch nicht rums.;Hat Maria die Box aufgehoben?;Ja.;Nein. ;B
+46;A;22;AR;mi;Noah hat zappzarapp einen Geldbeutel geklaut.;Ja, das stimmt, aber es war doch nicht  zappzarapp.;Hat Noah einen Geldbeutel geklaut?;Ja.;Nein. ;A
+47;A;23;AR;mp;Elena hat tipp tapp ein Schlafzimmer betreten.;Nein, das stimmt nicht, es war doch nicht tipp tapp.;Hat Elena die Küche betreten?;Ja.;Nein. ;B
+48;A;24;AR;vi;Zack hat Felix einen Hebel betätigt.;Ja, das stimmt, aber es war doch nicht zack.;Hat Felix den Hebel betätigt?;Ja.;Nein. ;A
+49;A;1;AH;gs;Marko möchte am Wochenende mit einer Gruppe von Leuten grillen. Genauer gesagt: Er wird eine große Feier veranstalten.;Nein, groß wird die Feier eigentlich nicht.;Will Marko etwas alleine unternehmen?;Ja.;Nein.;B
+50;A;2;AH;gt;Marie möchte im nächsten Jahr eine längere Reise machen. Genauer gesagt: Sie wird drei Monate reisen.;Nein, genauer fand ich die Information eigentlich nicht.;Will Marie verreisen?;Ja.;Nein.;A
+51;A;3;AH;gs;Tina kann heute Abend nicht. Genauer gesagt: Sie hat für heute Abend noch einiges vor.;Nein, sie wollte eigentlich den Abend alleine zu Hause verbringen.;Hat Tina vormittags Pläne?;Ja.;Nein.;B
+52;A;4;AH;gt;Thorsten hat sich beruflich neu orientiert. Genauer gesagt: Er hat seinen Job aufgegeben.;Nein, genauer fand ich die Information eigentlich nicht.;Hat es eine Veränderung in Thorstens Berufsleben gegeben?;Ja.;Nein.;A
+53;A;5;AH;es;Daria wird sich bald wieder einen Hund zulegen. Weißt du: Sie vermisst die langen Spaziergänge.;Nein, sie vermisst eigentlich die Gesellschaft.;Will Daria ein Katze adoptieren?;Ja.;Nein.;B
+54;A;6;AH;et;Daniel wird dieses Jahr nach Südafrika fliegen. Weißt du: Er wollte einfach mal etwas anderes sehen.;Nein, das wusste ich eigentlich nicht.;Fliegt Daniel nach Südafrika?;Ja.;Nein.;A
+55;A;7;AH;es;Alessandra fährt inzwischen mit dem Fahrrad zur Arbeit. Weißt du: Sie mag die Bewegung am Morgen.;Nein, sie trainiert eigentlich für eine lange Radtour.;Fährt Alessandra mit dem Auto zur Arbeit?;Ja.;Nein.;B
+56;A;8;AH;et;Alex wird sein Wohnzimmer neu einrichten. Weißt du: Er braucht einfach etwas Veränderung.;Nein, das wusste ich eigentlich nicht.;Wird Alex sein Wohnzimmer neu einrichten?;Ja.;Nein.;A
+57;A;9;AH;ws;Bob muss vor unserem Ausflug erst noch einkaufen. Was ich meine, ist: Er wird nicht pünktlich kommen.;Nein, das schafft er eigentlich vorher noch.;Geht Bob nach dem Ausflug einkaufen?;Ja.;Nein.;B
+58;A;10;AH;wt;Beate hat heute Morgen den frühen Bus verpasst. Was ich meine, ist: Sie kommt etwas später zur Arbeit.;Nein, das meinst du eigentlich gar nicht.;Hat Beate heute Morgen den Bus verpasst?;Ja.;Nein.;A
+59;A;11;AH;ws;Constantin hat seinen Spanischkurs absolviert. Was ich meine, ist: Er ist wirklich ein Sprachentalent.;Nein, er spricht eigentlich nur zwei Sprachen;Hat Constantin einen Italienischkurs absolviert?;Ja.;Nein.;B
+60;A;12;AH;wt;Carla hat dieses Jahr schon 35 Überstunden gemacht. Was ich meine, ist: Sie braucht dringend Urlaub. ;Nein, das meinst du eigentlich gar nicht.;Hat Carla dieses Jahr schon 35 Überstunden gemacht?;Ja.;Nein.;A
+61;A;13;AH;hs;Elmar muss dringend sein Auto aufräumen. Seien wir ehrlich: Der Wagen sah schon mal besser aus.;Nein, der Wagen ist eigentlich in Ordnung.;Sollte Elmar sein Motorrad waschen?;Ja.;Nein.;B
+62;A;14;AH;ht;Ezra sollte öfter kochen. Seien wir ehrlich: Sie könnte sich besser ernähren.;Nein, ehrlich fand ich das eigentlich nicht.;Sollte Ezra öfter putzen?;Ja.;Nein.;B
+63;A;15;AH;hs;Felix sollte wieder mehr Sport machen. Seien wir ehrlich: Seine Kondition hat deutlich nachgelassen.;Nein, er hat eigentlich noch immer viel Ausdauer.;Sollte Felix mehr musizieren?;Ja.;Nein.;B
+64;A;16;AH;ht;Frederike müsste ihre Pflanzen besser pflegen. Seien wir ehrlich: Einige sehen etwas angeschlagen aus.;Nein, ehrlich fand ich das eigentlich nicht.;Hat Frederike Pflanzen?;Ja.;Nein.;A
+65;A;17;AH;ks;Gabriel wird für das Sommerfest einen Salat vorbereiten. Der Punkt ist: Er ist nicht der beste Koch.;Nein, er kann eigentlich gut kochen.;Bringt Gabriel Salat zum Sommerfest mit?;Ja.;Nein.;A
+66;A;18;AH;kt;Gemma wird dieses Jahr keine große Geburtstagsfeier veranstalten. Der Punkt ist: Sie mag keine großen Menschenmengen.;Nein, es geht dir eigentlich um etwas anderes.;Feiert Gemma ihren Geburtstag dieses Jahr?;Ja.;Nein.;A
+67;A;19;AH;ks;Hendrik wird heute nicht mit ins Kino kommen. Der Punkt ist: Er hat den Rest der Woche Hausarrest.;Nein, er hat eigentlich zwei Wochen Hausarrest.;Kommt Hendrik mit ins Kino?;Ja.;Nein.;B
+68;A;20;AH;kt;Helen wird die Prüfung verschieben. Der Punkt ist: Sie braucht noch mehr Zeit für die Vorbereitung.;Nein, es geht dir eigentlich um etwas anderes.;Muss Helen eine Prüfung schreiben?;Ja.;Nein.;A
+69;A;21;AH;us;Ian wird keine Pakete für andere Leute mehr annehmen. Um das ganz klar zu sagen: Die Nachbarn von rechts bestellen nicht wenig.;Nein, die Nachbarn von links bestellen eigentlich mehr.;Wird Ian noch Pakete für andere Leute annehmen?;Ja.;Nein.;B
+70;A;22;AH;ut;Isabell wird dieses Wochenende zu Hause bleiben. Um das ganz klar zu sagen: Sie ist im Moment etwas unpässlich.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Bleibt Isabell dieses Wochenende zuhause?;Ja.;Nein.;A
+71;A;23;AH;us;Jochen wird seine Arbeitszeiten ändern. Um das ganz klar zu sagen: Die frühen Schichten sind etwas unpraktisch.;Nein, die späten Schichten fand er eigentlich blöder.;Behält Jochen seine Arbeitszeiten bei?;Ja.;Nein.;B
+72;A;24;AH;ut;Janina wird künftig häufiger mit dem Zug fahren. Um das ganz klar zu sagen: Autofahren macht ihr derzeit wenig Spaß.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Wird Janina in Zukunft häufiger mit dem Zug fahren?;Ja.;Nein.;A
+1;B;1;BJ;xnd;Klaus, den übrigens Paul morgen treffen will, will nach England auswandern.;Er will Klaus anrufen.;Will Klaus laut dem ersten Satz nach Irland auswandern?;Ja.;Nein.;B
+2;B;2;BJ;xad;Petra, die übrigens Alexa bei einer Verkehrskontrolle anhalten will, will ein Baumhaus bauen.;Sie will einen Apfelbaum pflanzen.;Will Alexa laut dem ersten Satz eine Verkehrskontrolle durchführen?;Ja.;Nein.;A
+3;B;3;BJ;ynb;Markus will Luis, der übrigens den Rektorposten übernehmen will, vom Flughafen abholen.;Er will in den Ruhestand gehen.;Will Luis laut dem ersten Satz die Leitung eines Krankenhauses übernehmen?;Ja.;Nein.;B
+4;B;4;BJ;yab;Clara will Sabrina, die übrigens ein Schloss erwerben will, am Vormittag besuchen.;Sie will Sabrina nur anrufen.;Will Clara laut dem ersten Satz Sabrina am Vormittag besuchen?;Ja.;Nein.;A
+5;B;5;BJ;ynd;Frederik will Ben, der übrigens einen Bausparvertrag abschließen will, beim Schulfest loben.;Er will eine Versicherung abschließen.;Hat Ben ein Haus gekauft?;Ja.;Nein.;B
+6;B;6;BJ;yad;Ines will Nina, die übrigens einen Sportwagen kaufen will, für Karneval schminken.;Sie will Nina frisieren.;Will Ines laut dem ersten Satz jemanden für Karneval zurechtmachen?;Ja.;Nein.;A
+7;B;7;BJ;xnb;Basti, den übrigens Tom nächsten Sommer heiraten will, will Moderator werden.;Er will die Hochzeit absagen.;Will Basti laut dem ersten Satz Schauspieler werden?;Ja.;Nein.;B
+8;B;8;BJ;xab;Anabel, die übrigens Paulina als Buchhalterin einstellen will, will eine Reise nach Indien machen.;Sie will in Schweden zelten.;Kann Paulina Arbeitsplätze vergeben?;Ja.;Nein.;A
+9;B;9;BJ;xnd;Dominik, den übrigens Justus beim Fußballspiel anfeuern will, will mit Delfinen schwimmen.;Er will Dominik ausbuhen.;Will Dominik laut dem ersten Satz mit Haien schwimmen?;Ja.;Nein.;B
+10;B;10;BJ;xad;Lilli, die übrigens Julia als Handwerkerin empfehlen will, will Bürgermeisterin werden.;Sie will im Gemeinderat bleiben.;Will Julia laut dem ersten Satz eine Handwerkerin empfehlen?;Ja.;Nein.;A
+11;B;11;BJ;ynb;Martin will Moritz, der übrigens auf die Malediven fliegen will, vor einer Prüfung beruhigen.;Er will eine Kreuzfahrt unternehmen.;Will Moritz laut dem ersten Satz nach Mallorca fliegen?;Ja.;Nein.;B
+12;B;12;BJ;yab;Hanna will Natascha, die übrigens eine Doktorarbeit schreiben will, beim Krafttraining unterstützen.;Sie will Natascha allein trainieren lassen.;Will Hanna laut dem ersten Satz jemandem beim Krafttraining helfen?;Ja.;Nein.;A
+13;B;13;BJ;ynd;Kai will Ingo, der übrigens eine Vase töpfern will, durch eine Burg führen.;Er will Seife herstellen.;Will Ingo eine Tasse töpfern?;Ja.;Nein.;B
+14;B;14;BJ;yad;Lisa will Lea, die übrigens ein Museum besuchen will, im Atelier fotografieren.;Sie will Lea malen.;Will Lisa laut dem ersten Satz im Atelier fotografieren?;Ja.;Nein.;A
+15;B;15;BJ;xnb;Simon, den übrigens Lukas nächste Woche befördern will, will einen Pullover stricken.;Er will Simon entlassen.;Will Simon laut dem ersten Satz eine Jacke stricken?;Ja.;Nein.;B
+16;B;16;BJ;xab;Paula, die übrigens Karla zur Geburtstagsfeier einladen will, will eine Kunstausstellung organisieren.;Sie will einen Maskenball veranstalten.;Will Karla laut dem ersten Satz Paula zu einer Geburtstagsfeier einladen?;Ja.;Nein.;A
+17;B;17;BJ;xnd;Peter, den übrigens Tom beim Klassenlehrer verpetzen will, will eine Halskette basteln.;Er will Peter decken.;Will Peter ein Armband kaufen?;Ja.;Nein.;B
+18;B;18;BJ;xad;Simone, die übrigens Emily beim Wettrennen anspornen will, will ein Theaterstück inszenieren.;Sie will eine Fernsehsendung drehen.;Will Emily laut dem ersten Satz jemanden bei einem Wettrennen anspornen?;Ja.;Nein.;A
+19;B;19;BJ;ynb;Jonas will Till, der übrigens aus Argentinien zurückkommen will, beim Vereinsfest öffentlich loben.;Er will nach Kanada weiterreisen.;Will Till laut dem ersten Satz aus Brasilien zurückkommen?;Ja.;Nein.;B
+20;B;20;BJ;yab;Luisa will Maria, die übrigens einen Oldtimer ersteigern will, auf der Arbeit kritisieren.;Sie will Maria loben.;Hat Luisa eine Arbeitsstelle?;Ja.;Nein.;A
+21;B;21;BJ;ynd;Andreas will Tim, der übrigens einen Berg besteigen will, am Mittwoch mit einem Geschenk überraschen.;Er will einen Tauchgang absolvieren.;Will Tim laut dem ersten Satz einen Marathon laufen?;Ja.;Nein.;B
+22;B;22;BJ;yad;Sonja will Jana, die übrigens eine Oper komponieren will, im Urlaub necken.;Sie will Jana umgarnen.;Will Sonja laut dem ersten Satz Jana im Urlaub necken?;Ja.;Nein.;A
+23;B;23;BJ;xnb;Rolf, den übrigens Karl zur Abschlussfeier begleiten will, will an einem Gesangswettbewerb teilnehmen.;Er will Rolf nur bis zum Eingang bringen.;Ist Rolf Teil eines Reitturniers?;Ja.;Nein.;B
+24;B;24;BJ;xab;Sonja, die übrigens Cindy während eines Vortrags unterbrechen will, will eine Modelkarriere beginnen.;Sie will als Fotografin arbeiten.;Will Cindy laut dem ersten Satz Sonja während eines Vortrags unterbrechen?;Ja.;Nein.;A
+25;B;1;BR;vi;Ruckzuck hat Luisa ein Gedicht vorgetragen.;Ja, das stimmt, aber es war doch nicht ruckzuck.;Hat Luisa ein Lied vorgesungen?;Ja.;Nein. ;B
+26;B;2;BR;vp;Holterdipolter hat Elda eine Kiste abgestellt.;Nein, das stimmt nicht, es war doch nicht holterdipolter.;Hat Elda eine Kiste platziert?;Ja.;Nein. ;A
+27;B;3;BR;mi;Anouk hat hopplahopp ein Zelt abgebaut.;Ja, das stimmt, aber es war doch nicht hopplahopp.;Hat Anouk das Zelt aufgebaut?;Ja.;Nein. ;B
+28;B;4;BR;mp;Lotta hat husch husch ein Gericht gekocht.;Nein, das stimmt nicht, es war doch nicht husch husch.;Hat Lotta gekocht?;Ja.;Nein. ;A
+29;B;5;BR;vi;Rums hat Nina eine Tür zugeworfen.;Ja, das stimmt, aber es war doch nicht rums.;Hat Nina ein Fenster geschlossen?;Ja.;Nein. ;B
+30;B;6;BR;vp;Zappzarapp hat Beate einen Schokoriegel eingesteckt.;Nein, das stimmt nicht, es war doch nicht  zappzarapp.;Hat Beate einen Schokoriegel genommen?;Ja.;Nein. ;A
+31;B;7;BR;mi;Celine hat tipp tapp ein Haus verlassen.;Ja, das stimmt, aber es war doch nicht tipp tapp.;Hat Celine die Gartenhütte verlassen?;Ja.;Nein. ;B
+32;B;8;BR;mp;Kathrin hat zack ein Seil losgelassen.;Nein, das stimmt nicht, es war doch nicht zack.;Hat Kathrin ein Seil benutzt?;Ja.;Nein. ;A
+33;B;9;BR;vi;Ruckzuck hat Luis ein Rätsel gelöst.;Ja, das stimmt, aber es war doch nicht ruckzuck.;Hat Luis Tetris gespielt?;Ja.;Nein. ;B
+34;B;10;BR;vp;Holterdipolter hat Max einen Schrank aufgebaut.;Nein, das stimmt nicht, es war doch nicht holterdipolter.;Hat Max einen Schrank aufgebaut?;Ja.;Nein. ;A
+35;B;11;BR;mi;Torben hat hopplahopp eine Decke aufgehängt.;Ja, das stimmt, aber es war doch nicht hopplahopp.;Hat Torben Wäsche gefaltet?;Ja.;Nein. ;B
+36;B;12;BR;mp;Nico hat husch husch eine Hausaufgabe gemacht.;Nein, das stimmt nicht, es war doch nicht husch husch.;Hat Nico eine Hausaufgabe gemacht?;Ja.;Nein. ;A
+37;B;13;BR;vi;Rums hat Tom ein Garagentor geschlossen.;Ja, das stimmt, aber es war doch nicht rums.;Hat Tom die Garage offen gelassen?;Ja.;Nein. ;B
+38;B;14;BR;vp;Zappzarapp hat Lukas ein Geschenk mitgenommen.;Nein, das stimmt nicht, es war doch nicht  zappzarapp.;Hat Lukas ein Geschenk mitgenommen?;Ja.;Nein. ;A
+39;B;15;BR;mi;Finn hat tipp tapp einen Flur durchquert.;Ja, das stimmt, aber es war doch nicht tipp tapp.;Hat Finn einen Wald durchquert?;Ja.;Nein. ;B
+40;B;16;BR;mp;Peter hat zack einen Vorhang aufgezogen.;Nein, das stimmt nicht, es war doch nicht zack.;Hat Peter den Vorhang geöffnet?;Ja.;Nein. ;A
+41;B;17;BR;vi;Ruckzuck hat Nadine ein T-Shirt zusammengelegt.;Ja, das stimmt, aber es war doch nicht ruckzuck.;Hat Nadine Hosen zusammengelegt?;Ja.;Nein. ;B
+42;B;18;BR;vp;Holterdipolter hat Erik einen Fensterladen verriegelt.;Nein, das stimmt nicht, es war doch nicht holterdipolter.;Hat Erik den Fensterladen verriegelt?;Ja.;Nein. ;A
+43;B;19;BR;mi;Meike hat hopplahopp ein Zimmer aufgeräumt.;Ja, das stimmt, aber es war doch nicht hopplahopp.;Hat Meike ein Zimmer gemietet?;Ja.;Nein. ;B
+44;B;20;BR;mp;Elias hat husch husch ein Souvenir eingepackt.;Nein, das stimmt nicht, es war doch nicht husch husch.;Hat Elias ein Souvenir eingepackt?;Ja.;Nein. ;A
+45;B;21;BR;vi;Rums hat Maria eine Box abgesetzt.;Ja, das stimmt, aber es war doch nicht rums.;Hat Maria die Box aufgehoben?;Ja.;Nein. ;B
+46;B;22;BR;vp;Zappzarapp hat Noah einen Geldbeutel geklaut.;Nein, das stimmt nicht, es war doch nicht  zappzarapp.;Hat Noah einen Geldbeutel geklaut?;Ja.;Nein. ;A
+47;B;23;BR;mi;Elena hat tipp tapp ein Schlafzimmer betreten.;Ja, das stimmt, aber es war doch nicht tipp tapp.;Hat Elena die Küche betreten?;Ja.;Nein. ;B
+48;B;24;BR;mp;Felix hat zack einen Hebel betätigt.;Nein, das stimmt nicht, es war doch nicht zack.;Hat Felix den Hebel betätigt?;Ja.;Nein. ;A
+49;B;1;BH;gt;Marko möchte am Wochenende mit einer Gruppe von Leuten grillen. Genauer gesagt: Er wird eine große Feier veranstalten.;Nein, genauer fand ich die Information eigentlich nicht.;Will Marko etwas alleine unternehmen?;Ja.;Nein.;B
+50;B;2;BH;gs;Marie möchte im nächsten Jahr eine längere Reise machen. Genauer gesagt: Sie wird drei Monate reisen.;Nein, sie wird eigentlich länger unterwegs sein.;Will Marie verreisen?;Ja.;Nein.;A
+51;B;3;BH;gt;Tina kann heute Abend nicht. Genauer gesagt: Sie hat für heute Abend noch einiges vor.;Nein, genauer fand ich die Information eigentlich nicht.;Hat Tina vormittags Pläne?;Ja.;Nein.;B
+52;B;4;BH;gs;Thorsten hat sich beruflich neu orientiert. Genauer gesagt: Er hat seinen Job aufgegeben.;Nein, er hat eigentlich die Abteilung gewechselt.;Hat es eine Veränderung in Thorstens Berufsleben gegeben?;Ja.;Nein.;A
+53;B;5;BH;et;Daria wird sich bald wieder einen Hund zulegen. Weißt du: Sie vermisst die langen Spaziergänge.;Nein, das wusste ich eigentlich nicht.;Will Daria ein Katze adoptieren?;Ja.;Nein.;B
+54;B;6;BH;es;Daniel wird dieses Jahr nach Südafrika fliegen. Weißt du: Er wollte einfach mal etwas anderes sehen.;Nein, er besucht dort eigentlich Verwandte.;Fliegt Daniel nach Südafrika?;Ja.;Nein.;A
+55;B;7;BH;et;Alessandra fährt inzwischen mit dem Fahrrad zur Arbeit. Weißt du: Sie mag die Bewegung am Morgen.;Nein, das wusste ich eigentlich nicht.;Fährt Alessandra mit dem Auto zur Arbeit?;Ja.;Nein.;B
+56;B;8;BH;es;Alex wird sein Wohnzimmer neu einrichten. Weißt du: Er braucht einfach etwas Veränderung.;Nein, er hatte eigentlich einen Wasserschaden.;Wird Alex sein Wohnzimmer neu einrichten?;Ja.;Nein.;A
+57;B;9;BH;wt;Bob muss vor unserem Ausflug erst noch einkaufen. Was ich meine, ist: Er wird nicht pünktlich kommen.;Nein, das meinst du eigentlich gar nicht.;Geht Bob nach dem Ausflug einkaufen?;Ja.;Nein.;B
+58;B;10;BH;ws;Beate hat heute Morgen den frühen Bus verpasst. Was ich meine, ist: Sie kommt etwas später zur Arbeit.;Nein, sie wird es eigentlich noch pünktlich schaffen.;Hat Beate heute Morgen den Bus verpasst?;Ja.;Nein.;A
+59;B;11;BH;wt;Constantin hat seinen Spanischkurs absolviert. Was ich meine, ist: Er ist wirklich ein Sprachentalent.;Nein, das meinst du eigentlich gar nicht.;Hat Constantin einen Italienischkurs absolviert?;Ja.;Nein.;B
+60;B;12;BH;ws;Carla hat dieses Jahr schon 35 Überstunden gemacht. Was ich meine, ist: Sie braucht dringend Urlaub. ;Nein, sie braucht eigentlich einen anderen Job.;Hat Carla dieses Jahr schon 35 Überstunden gemacht?;Ja.;Nein.;A
+61;B;13;BH;ht;Elmar muss dringend sein Auto aufräumen. Seien wir ehrlich: Der Wagen sah schon mal besser aus.;Nein, ehrlich fand ich das eigentlich nicht.;Sollte Elmar sein Motorrad waschen?;Ja.;Nein.;B
+62;B;14;BH;hs;Ezra sollte öfter kochen. Seien wir ehrlich: Sie könnte sich besser ernähren.;Nein, sie isst eigentlich die meiste Zeit gesund.;Sollte Ezra öfter putzen?;Ja.;Nein.;B
+63;B;15;BH;ht;Felix sollte wieder mehr Sport machen. Seien wir ehrlich: Seine Kondition hat deutlich nachgelassen.;Nein, ehrlich fand ich das eigentlich nicht.;Sollte Felix mehr musizieren?;Ja.;Nein.;B
+64;B;16;BH;hs;Frederike müsste ihre Pflanzen besser pflegen. Seien wir ehrlich: Einige sehen etwas angeschlagen aus.;Nein, ihre Pflanzen sehen eigentlich sehr gut aus.;Hat Frederike Pflanzen?;Ja.;Nein.;A
+65;B;17;BH;kt;Gabriel wird für das Sommerfest einen Salat vorbereiten. Der Punkt ist: Er ist nicht der beste Koch.;Nein, es geht dir eigentlich um etwas anderes.;Bringt Gabriel Salat zum Sommerfest mit?;Ja.;Nein.;A
+66;B;18;BH;ks;Gemma wird dieses Jahr keine große Geburtstagsfeier veranstalten. Der Punkt ist: Sie mag keine großen Menschenmengen.;Nein, große Gruppen stören sie eigentlich gar nicht.;Feiert Gemma ihren Geburtstag dieses Jahr?;Ja.;Nein.;A
+67;B;19;BH;kt;Hendrik wird heute nicht mit ins Kino kommen. Der Punkt ist: Er hat den Rest der Woche Hausarrest.;Nein, es geht dir eigentlich um etwas anderes.;Kommt Hendrik mit ins Kino?;Ja.;Nein.;B
+68;B;20;BH;ks;Helen wird die Prüfung verschieben. Der Punkt ist: Sie braucht noch mehr Zeit für die Vorbereitung.;Nein, genug vorbereitet ist sie eigentlich schon.;Muss Helen eine Prüfung schreiben?;Ja.;Nein.;A
+69;B;21;BH;ut;Ian wird keine Pakete für andere Leute mehr annehmen. Um das ganz klar zu sagen: Die Nachbarn von rechts bestellen nicht wenig.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Wird Ian noch Pakete für andere Leute annehmen?;Ja.;Nein.;B
+70;B;22;BH;us;Isabell wird dieses Wochenende zu Hause bleiben. Um das ganz klar zu sagen: Sie ist im Moment etwas unpässlich.;Nein, sie war vorhin eigentlich noch fit.;Bleibt Isabell dieses Wochenende zuhause?;Ja.;Nein.;A
+71;B;23;BH;ut;Jochen wird seine Arbeitszeiten ändern. Um das ganz klar zu sagen: Die frühen Schichten sind etwas unpraktisch.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Behält Jochen seine Arbeitszeiten bei?;Ja.;Nein.;B
+72;B;24;BH;us;Janina wird künftig häufiger mit dem Zug fahren. Um das ganz klar zu sagen: Autofahren macht ihr derzeit wenig Spaß.;Nein, sie hat eigentlich derzeit keinen Führerschein.;Wird Janina in Zukunft häufiger mit dem Zug fahren?;Ja.;Nein.;A
+1;C;1;CJ;xab;Klaus, den übrigens Paul morgen treffen will, will nach England auswandern.;Er will nach Australien ziehen.;Will Klaus laut dem ersten Satz nach Irland auswandern?;Ja.;Nein.;B
+2;C;2;CJ;xnd;Petra, die übrigens Alexa bei einer Verkehrskontrolle anhalten will, will ein Baumhaus bauen.;Sie will Petra durchwinken.;Will Alexa laut dem ersten Satz eine Verkehrskontrolle durchführen?;Ja.;Nein.;A
+3;C;3;CJ;xad;Luis, den übrigens Markus vom Flughafen abholen will, will den Rektorposten übernehmen.;Er will in den Ruhestand gehen.;Will Luis laut dem ersten Satz die Leitung eines Krankenhauses übernehmen?;Ja.;Nein.;B
+4;C;4;CJ;ynb;Clara will Sabrina, die übrigens ein Schloss erwerben will, am Vormittag besuchen.;Sie will eine Villa kaufen.;Will Clara laut dem ersten Satz Sabrina am Vormittag besuchen?;Ja.;Nein.;A
+5;C;5;CJ;yab;Frederik will Ben, der übrigens einen Bausparvertrag abschließen will, beim Schulfest loben.;Er will Ben kritisieren.;Hat Ben ein Haus gekauft?;Ja.;Nein.;B
+6;C;6;CJ;ynd;Ines will Nina, die übrigens einen Sportwagen kaufen will, für Karneval schminken.;Sie will einen Wohnwagen ausbauen.;Will Ines laut dem ersten Satz jemanden für Karneval zurechtmachen?;Ja.;Nein.;A
+7;C;7;CJ;yad;Tom will Basti, der übrigens Moderator werden will, nächsten Sommer heiraten.;Er will die Hochzeit absagen.;Will Basti laut dem ersten Satz Schauspieler werden?;Ja.;Nein.;B
+8;C;8;CJ;xnb;Anabel, die übrigens Paulina als Buchhalterin einstellen will, will eine Reise nach Indien machen.;Sie will Anabel eine Absage schicken.;Kann Paulina Arbeitsplätze vergeben?;Ja.;Nein.;A
+9;C;9;CJ;xab;Dominik, den übrigens Justus beim Fußballspiel anfeuern will, will mit Delfinen schwimmen.;Er will Wale beobachten.;Will Dominik laut dem ersten Satz mit Haien schwimmen?;Ja.;Nein.;B
+10;C;10;CJ;xnd;Lilli, die übrigens Julia als Handwerkerin empfehlen will, will Bürgermeisterin werden.;Sie will von Lilli abraten.;Will Julia laut dem ersten Satz eine Handwerkerin empfehlen?;Ja.;Nein.;A
+11;C;11;CJ;xad;Moritz, den übrigens Martin vor einer Prüfung beruhigen will, will auf die Malediven fliegen.;Er will eine Kreuzfahrt unternehmen.;Will Moritz laut dem ersten Satz nach Mallorca fliegen?;Ja.;Nein.;B
+12;C;12;CJ;ynb;Hanna will Natascha, die übrigens eine Doktorarbeit schreiben will, beim Krafttraining unterstützen.;Sie will einen Roman veröffentlichen.;Will Hanna laut dem ersten Satz jemandem beim Krafttraining helfen?;Ja.;Nein.;A
+13;C;13;CJ;yab;Kai will Ingo, der übrigens eine Vase töpfern will, durch eine Burg führen.;Er will Ingo nur den Burghof zeigen.;Will Ingo eine Tasse töpfern?;Ja.;Nein.;B
+14;C;14;CJ;ynd;Lisa will Lea, die übrigens ein Museum besuchen will, im Atelier fotografieren.;Sie will am Strand spazieren gehen.;Will Lisa laut dem ersten Satz im Atelier fotografieren?;Ja.;Nein.;A
+15;C;15;CJ;yad;Lukas will Simon, der übrigens einen Pullover stricken will, nächste Woche befördern.;Er will Simon entlassen.;Will Simon laut dem ersten Satz eine Jacke stricken?;Ja.;Nein.;B
+16;C;16;CJ;xnb;Paula, die übrigens Karla zur Geburtstagsfeier einladen will, will eine Kunstausstellung organisieren.;Sie will Paula ausladen.;Will Karla laut dem ersten Satz Paula zu einer Geburtstagsfeier einladen?;Ja.;Nein.;A
+17;C;17;CJ;xab;Peter, den übrigens Tom beim Klassenlehrer verpetzen will, will eine Halskette basteln.;Er will Ohrringe anfertigen.;Will Peter ein Armband kaufen?;Ja.;Nein.;B
+18;C;18;CJ;xnd;Simone, die übrigens Emily beim Wettrennen anspornen will, will ein Theaterstück inszenieren.;Sie will Simone vom Start abraten.;Will Emily laut dem ersten Satz jemanden bei einem Wettrennen anspornen?;Ja.;Nein.;A
+19;C;19;CJ;xad;Till, den übrigens Jonas beim Vereinsfest öffentlich loben will, will aus Argentinien zurückkommen.;Er will nach Kanada weiterreisen.;Will Till laut dem ersten Satz aus Brasilien zurückkommen?;Ja.;Nein.;B
+20;C;20;CJ;ynb;Luisa will Maria, die übrigens einen Oldtimer ersteigern will, auf der Arbeit kritisieren.;Sie will ein Segelboot mieten.;Hat Luisa eine Arbeitsstelle?;Ja.;Nein.;A
+21;C;21;CJ;yab;Andreas will Tim, der übrigens einen Berg besteigen will, am Mittwoch mit einem Geschenk überraschen.;Er will Tim einen Streich spielen.;Will Tim laut dem ersten Satz einen Marathon laufen?;Ja.;Nein.;B
+22;C;22;CJ;ynd;Sonja will Jana, die übrigens eine Oper komponieren will, im Urlaub necken.;Sie will ein Rockalbum aufnehmen.;Will Sonja laut dem ersten Satz Jana im Urlaub necken?;Ja.;Nein.;A
+23;C;23;CJ;yad;Karl will Rolf, der übrigens an einem Gesangswettbewerb teilnehmen will, zur Abschlussfeier begleiten.;Er will Rolf nur bis zum Eingang bringen.;Ist Rolf Teil eines Reitturniers?;Ja.;Nein.;B
+24;C;24;CJ;xnb;Sonja, die übrigens Cindy während eines Vortrags unterbrechen will, will eine Modelkarriere beginnen.;Sie will Sonja ausreden lassen.;Will Cindy laut dem ersten Satz Sonja während eines Vortrags unterbrechen?;Ja.;Nein.;A
+25;C;1;CR;mp;Luisa hat ruckzuck ein Gedicht vorgetragen.;Nein, das stimmt nicht, es war doch nicht ruckzuck.;Hat Luisa ein Lied vorgesungen?;Ja.;Nein. ;B
+26;C;2;CR;vi;Holterdipolter hat Elda eine Kiste abgestellt.;Ja, das stimmt, aber es war doch nicht holterdipolter.;Hat Elda eine Kiste platziert?;Ja.;Nein. ;A
+27;C;3;CR;vp;Hopplahopp hat Anouk ein Zelt abgebaut.;Nein, das stimmt nicht, es war doch nicht hopplahopp.;Hat Anouk das Zelt aufgebaut?;Ja.;Nein. ;B
+28;C;4;CR;mi;Lotta hat husch husch ein Gericht gekocht.;Ja, das stimmt, aber es war doch nicht husch husch.;Hat Lotta gekocht?;Ja.;Nein. ;A
+29;C;5;CR;mp;Nina hat rums eine Tür zugeworfen.;Nein, das stimmt nicht, es war doch nicht rums.;Hat Nina ein Fenster geschlossen?;Ja.;Nein. ;B
+30;C;6;CR;vi;Zappzarapp hat Beate einen Schokoriegel eingesteckt.;Ja, das stimmt, aber es war doch nicht  zappzarapp.;Hat Beate einen Schokoriegel genommen?;Ja.;Nein. ;A
+31;C;7;CR;vp;Tipp tapp hat Celine ein Haus verlassen. ;Nein, das stimmt nicht, es war doch nicht tipp tapp.;Hat Celine die Gartenhütte verlassen?;Ja.;Nein. ;B
+32;C;8;CR;mi;Kathrin hat zack ein Seil losgelassen.;Ja, das stimmt, aber es war doch nicht zack.;Hat Kathrin ein Seil benutzt?;Ja.;Nein. ;A
+33;C;9;CR;mp;Luis hat ruckzuck ein Rätsel gelöst. ;Nein, das stimmt nicht, es war doch nicht ruckzuck.;Hat Luis Tetris gespielt?;Ja.;Nein. ;B
+34;C;10;CR;vi;Holterdipolter hat Max einen Schrank aufgebaut.;Ja, das stimmt, aber es war doch nicht holterdipolter.;Hat Max einen Schrank aufgebaut?;Ja.;Nein. ;A
+35;C;11;CR;vp;Hopplahopp hat Torben eine Decke aufgehängt.;Nein, das stimmt nicht, es war doch nicht hopplahopp.;Hat Torben Wäsche gefaltet?;Ja.;Nein. ;B
+36;C;12;CR;mi;Nico hat husch husch eine Hausaufgabe gemacht.;Ja, das stimmt, aber es war doch nicht husch husch.;Hat Nico eine Hausaufgabe gemacht?;Ja.;Nein. ;A
+37;C;13;CR;mp;Tom hat rums ein Garagentor geschlossen.;Nein, das stimmt nicht, es war doch nicht rums.;Hat Tom die Garage offen gelassen?;Ja.;Nein. ;B
+38;C;14;CR;vi;Zappzarapp hat Lukas ein Geschenk mitgenommen.;Ja, das stimmt, aber es war doch nicht  zappzarapp.;Hat Lukas ein Geschenk mitgenommen?;Ja.;Nein. ;A
+39;C;15;CR;vp;Tipp tapp hat Finn einen Flur durchquert.;Nein, das stimmt nicht, es war doch nicht tipp tapp.;Hat Finn einen Wald durchquert?;Ja.;Nein. ;B
+40;C;16;CR;mi;Peter hat zack einen Vorhang aufgezogen.;Ja, das stimmt, aber es war doch nicht zack.;Hat Peter den Vorhang geöffnet?;Ja.;Nein. ;A
+41;C;17;CR;mp;Nadine hat ruckzuck ein T-Shirt zusammengelegt.;Nein, das stimmt nicht, es war doch nicht ruckzuck.;Hat Nadine Hosen zusammengelegt?;Ja.;Nein. ;B
+42;C;18;CR;vi;Holterdipolter hat Erik einen Fensterladen verriegelt.;Ja, das stimmt, aber es war doch nicht holterdipolter.;Hat Erik den Fensterladen verriegelt?;Ja.;Nein. ;A
+43;C;19;CR;vp;Hopplahopp hat Meike ein Zimmer aufgeräumt.;Nein, das stimmt nicht, es war doch nicht hopplahopp.;Hat Meike ein Zimmer gemietet?;Ja.;Nein. ;B
+44;C;20;CR;mi;Elias hat husch husch ein Souvenir eingepackt.;Ja, das stimmt, aber es war doch nicht husch husch.;Hat Elias ein Souvenir eingepackt?;Ja.;Nein. ;A
+45;C;21;CR;mp;Maria hat rums eine Box abgesetzt.;Nein, das stimmt nicht, es war doch nicht rums.;Hat Maria die Box aufgehoben?;Ja.;Nein. ;B
+46;C;22;CR;vi;Zappzarapp hat Noah einen Geldbeutel geklaut.;Ja, das stimmt, aber es war doch nicht  zappzarapp.;Hat Noah einen Geldbeutel geklaut?;Ja.;Nein. ;A
+47;C;23;CR;vp;Tipp tapp hat Elena ein Schlafzimmer betreten.;Nein, das stimmt nicht, es war doch nicht tipp tapp.;Hat Elena die Küche betreten?;Ja.;Nein. ;B
+48;C;24;CR;mi;Felix hat zack einen Hebel betätigt.;Ja, das stimmt, aber es war doch nicht zack.;Hat Felix den Hebel betätigt?;Ja.;Nein. ;A
+49;C;1;AH;gs;Marko möchte am Wochenende mit einer Gruppe von Leuten grillen. Genauer gesagt: Er wird eine große Feier veranstalten.;Nein, groß wird die Feier eigentlich nicht.;Will Marko etwas alleine unternehmen?;Ja.;Nein.;B
+50;C;2;AH;gt;Marie möchte im nächsten Jahr eine längere Reise machen. Genauer gesagt: Sie wird drei Monate reisen.;Nein, genauer fand ich die Information eigentlich nicht.;Will Marie verreisen?;Ja.;Nein.;A
+51;C;3;AH;gs;Tina kann heute Abend nicht. Genauer gesagt: Sie hat für heute Abend noch einiges vor.;Nein, sie wollte eigentlich den Abend alleine zu Hause verbringen.;Hat Tina vormittags Pläne?;Ja.;Nein.;B
+52;C;4;AH;gt;Thorsten hat sich beruflich neu orientiert. Genauer gesagt: Er hat seinen Job aufgegeben.;Nein, genauer fand ich die Information eigentlich nicht.;Hat es eine Veränderung in Thorstens Berufsleben gegeben?;Ja.;Nein.;A
+53;C;5;AH;es;Daria wird sich bald wieder einen Hund zulegen. Weißt du: Sie vermisst die langen Spaziergänge.;Nein, sie vermisst eigentlich die Gesellschaft.;Will Daria ein Katze adoptieren?;Ja.;Nein.;B
+54;C;6;AH;et;Daniel wird dieses Jahr nach Südafrika fliegen. Weißt du: Er wollte einfach mal etwas anderes sehen.;Nein, das wusste ich eigentlich nicht.;Fliegt Daniel nach Südafrika?;Ja.;Nein.;A
+55;C;7;AH;es;Alessandra fährt inzwischen mit dem Fahrrad zur Arbeit. Weißt du: Sie mag die Bewegung am Morgen.;Nein, sie trainiert eigentlich für eine lange Radtour.;Fährt Alessandra mit dem Auto zur Arbeit?;Ja.;Nein.;B
+56;C;8;AH;et;Alex wird sein Wohnzimmer neu einrichten. Weißt du: Er braucht einfach etwas Veränderung.;Nein, das wusste ich eigentlich nicht.;Wird Alex sein Wohnzimmer neu einrichten?;Ja.;Nein.;A
+57;C;9;AH;ws;Bob muss vor unserem Ausflug erst noch einkaufen. Was ich meine, ist: Er wird nicht pünktlich kommen.;Nein, das schafft er eigentlich vorher noch.;Geht Bob nach dem Ausflug einkaufen?;Ja.;Nein.;B
+58;C;10;AH;wt;Beate hat heute Morgen den frühen Bus verpasst. Was ich meine, ist: Sie kommt etwas später zur Arbeit.;Nein, das meinst du eigentlich gar nicht.;Hat Beate heute Morgen den Bus verpasst?;Ja.;Nein.;A
+59;C;11;AH;ws;Constantin hat seinen Spanischkurs absolviert. Was ich meine, ist: Er ist wirklich ein Sprachentalent.;Nein, er spricht eigentlich nur zwei Sprachen;Hat Constantin einen Italienischkurs absolviert?;Ja.;Nein.;B
+60;C;12;AH;wt;Carla hat dieses Jahr schon 35 Überstunden gemacht. Was ich meine, ist: Sie braucht dringend Urlaub. ;Nein, das meinst du eigentlich gar nicht.;Hat Carla dieses Jahr schon 35 Überstunden gemacht?;Ja.;Nein.;A
+61;C;13;AH;hs;Elmar muss dringend sein Auto aufräumen. Seien wir ehrlich: Der Wagen sah schon mal besser aus.;Nein, der Wagen ist eigentlich in Ordnung.;Sollte Elmar sein Motorrad waschen?;Ja.;Nein.;B
+62;C;14;AH;ht;Ezra sollte öfter kochen. Seien wir ehrlich: Sie könnte sich besser ernähren.;Nein, ehrlich fand ich das eigentlich nicht.;Sollte Ezra öfter putzen?;Ja.;Nein.;B
+63;C;15;AH;hs;Felix sollte wieder mehr Sport machen. Seien wir ehrlich: Seine Kondition hat deutlich nachgelassen.;Nein, er hat eigentlich noch immer viel Ausdauer.;Sollte Felix mehr musizieren?;Ja.;Nein.;B
+64;C;16;AH;ht;Frederike müsste ihre Pflanzen besser pflegen. Seien wir ehrlich: Einige sehen etwas angeschlagen aus.;Nein, ehrlich fand ich das eigentlich nicht.;Hat Frederike Pflanzen?;Ja.;Nein.;A
+65;C;17;AH;ks;Gabriel wird für das Sommerfest einen Salat vorbereiten. Der Punkt ist: Er ist nicht der beste Koch.;Nein, er kann eigentlich gut kochen.;Bringt Gabriel Salat zum Sommerfest mit?;Ja.;Nein.;A
+66;C;18;AH;kt;Gemma wird dieses Jahr keine große Geburtstagsfeier veranstalten. Der Punkt ist: Sie mag keine großen Menschenmengen.;Nein, es geht dir eigentlich um etwas anderes.;Feiert Gemma ihren Geburtstag dieses Jahr?;Ja.;Nein.;A
+67;C;19;AH;ks;Hendrik wird heute nicht mit ins Kino kommen. Der Punkt ist: Er hat den Rest der Woche Hausarrest.;Nein, er hat eigentlich zwei Wochen Hausarrest.;Kommt Hendrik mit ins Kino?;Ja.;Nein.;B
+68;C;20;AH;kt;Helen wird die Prüfung verschieben. Der Punkt ist: Sie braucht noch mehr Zeit für die Vorbereitung.;Nein, es geht dir eigentlich um etwas anderes.;Muss Helen eine Prüfung schreiben?;Ja.;Nein.;A
+69;C;21;AH;us;Ian wird keine Pakete für andere Leute mehr annehmen. Um das ganz klar zu sagen: Die Nachbarn von rechts bestellen nicht wenig.;Nein, die Nachbarn von links bestellen eigentlich mehr.;Wird Ian noch Pakete für andere Leute annehmen?;Ja.;Nein.;B
+70;C;22;AH;ut;Isabell wird dieses Wochenende zu Hause bleiben. Um das ganz klar zu sagen: Sie ist im Moment etwas unpässlich.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Bleibt Isabell dieses Wochenende zuhause?;Ja.;Nein.;A
+71;C;23;AH;us;Jochen wird seine Arbeitszeiten ändern. Um das ganz klar zu sagen: Die frühen Schichten sind etwas unpraktisch.;Nein, die späten Schichten fand er eigentlich blöder.;Behält Jochen seine Arbeitszeiten bei?;Ja.;Nein.;B
+72;C;24;AH;ut;Janina wird künftig häufiger mit dem Zug fahren. Um das ganz klar zu sagen: Autofahren macht ihr derzeit wenig Spaß.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Wird Janina in Zukunft häufiger mit dem Zug fahren?;Ja.;Nein.;A
+1;D;1;DJ;xnb;Klaus, den übrigens Paul morgen treffen will, will nach England auswandern.;Er will Klaus anrufen.;Will Klaus laut dem ersten Satz nach Irland auswandern?;Ja.;Nein.;B
+2;D;2;DJ;xab;Petra, die übrigens Alexa bei einer Verkehrskontrolle anhalten will, will ein Baumhaus bauen.;Sie will einen Apfelbaum pflanzen.;Will Alexa laut dem ersten Satz eine Verkehrskontrolle durchführen?;Ja.;Nein.;A
+3;D;3;DJ;xnd;Luis, den übrigens Markus vom Flughafen abholen will, will den Rektorposten übernehmen.;Er will Luis ein Taxi schicken.;Will Luis laut dem ersten Satz die Leitung eines Krankenhauses übernehmen?;Ja.;Nein.;B
+4;D;4;DJ;xad;Sabrina, die übrigens Clara am Vormittag besuchen will, will ein Schloss erwerben.;Sie will eine Villa kaufen.;Will Clara laut dem ersten Satz Sabrina am Vormittag besuchen?;Ja.;Nein.;A
+5;D;5;DJ;ynb;Frederik will Ben, der übrigens einen Bausparvertrag abschließen will, beim Schulfest loben.;Er will eine Versicherung abschließen.;Hat Ben ein Haus gekauft?;Ja.;Nein.;B
+6;D;6;DJ;yab;Ines will Nina, die übrigens einen Sportwagen kaufen will, für Karneval schminken.;Sie will Nina frisieren.;Will Ines laut dem ersten Satz jemanden für Karneval zurechtmachen?;Ja.;Nein.;A
+7;D;7;DJ;ynd;Tom will Basti, der übrigens Moderator werden will, nächsten Sommer heiraten.;Er will eine Pflegeausbildung anfangen.;Will Basti laut dem ersten Satz Schauspieler werden?;Ja.;Nein.;B
+8;D;8;DJ;yad;Paulina will Anabel, die übrigens eine Reise nach Indien machen will, als Buchhalterin einstellen.;Sie will Anabel eine Absage schicken.;Kann Paulina Arbeitsplätze vergeben?;Ja.;Nein.;A
+9;D;9;DJ;xnb;Dominik, den übrigens Justus beim Fußballspiel anfeuern will, will mit Delfinen schwimmen.;Er will Dominik ausbuhen.;Will Dominik laut dem ersten Satz mit Haien schwimmen?;Ja.;Nein.;B
+10;D;10;DJ;xab;Lilli, die übrigens Julia als Handwerkerin empfehlen will, will Bürgermeisterin werden.;Sie will im Gemeinderat bleiben.;Will Julia laut dem ersten Satz eine Handwerkerin empfehlen?;Ja.;Nein.;A
+11;D;11;DJ;xnd;Moritz, den übrigens Martin vor einer Prüfung beruhigen will, will auf die Malediven fliegen.;Er will Moritz unter Druck setzen.;Will Moritz laut dem ersten Satz nach Mallorca fliegen?;Ja.;Nein.;B
+12;D;12;DJ;xad;Natascha, die übrigens Hanna beim Krafttraining unterstützen will, will eine Doktorarbeit schreiben.;Sie will einen Roman veröffentlichen.;Will Hanna laut dem ersten Satz jemandem beim Krafttraining helfen?;Ja.;Nein.;A
+13;D;13;DJ;ynb;Kai will Ingo, der übrigens eine Vase töpfern will, durch eine Burg führen.;Er will Seife herstellen.;Will Ingo eine Tasse töpfern?;Ja.;Nein.;B
+14;D;14;DJ;yab;Lisa will Lea, die übrigens ein Museum besuchen will, im Atelier fotografieren.;Sie will Lea malen.;Will Lisa laut dem ersten Satz im Atelier fotografieren?;Ja.;Nein.;A
+15;D;15;DJ;ynd;Lukas will Simon, der übrigens einen Pullover stricken will, nächste Woche befördern.;Er will einen Schal häkeln.;Will Simon laut dem ersten Satz eine Jacke stricken?;Ja.;Nein.;B
+16;D;16;DJ;yad;Karla will Paula, die übrigens eine Kunstausstellung organisieren will, zur Geburtstagsfeier einladen.;Sie will Paula ausladen.;Will Karla laut dem ersten Satz Paula zu einer Geburtstagsfeier einladen?;Ja.;Nein.;A
+17;D;17;DJ;xnb;Peter, den übrigens Tom beim Klassenlehrer verpetzen will, will eine Halskette basteln.;Er will Peter decken.;Will Peter ein Armband kaufen?;Ja.;Nein.;B
+18;D;18;DJ;xab;Simone, die übrigens Emily beim Wettrennen anspornen will, will ein Theaterstück inszenieren.;Sie will eine Fernsehsendung drehen.;Will Emily laut dem ersten Satz jemanden bei einem Wettrennen anspornen?;Ja.;Nein.;A
+19;D;19;DJ;xnd;Till, den übrigens Jonas beim Vereinsfest öffentlich loben will, will aus Argentinien zurückkommen.;Er will Till öffentlich kritisieren.;Will Till laut dem ersten Satz aus Brasilien zurückkommen?;Ja.;Nein.;B
+20;D;20;DJ;xad;Maria, die übrigens Luisa auf der Arbeit kritisieren will, will einen Oldtimer ersteigern.;Sie will ein Segelboot mieten.;Hat Luisa eine Arbeitsstelle?;Ja.;Nein.;A
+21;D;21;DJ;ynb;Andreas will Tim, der übrigens einen Berg besteigen will, am Mittwoch mit einem Geschenk überraschen.;Er will einen Tauchgang absolvieren.;Will Tim laut dem ersten Satz einen Marathon laufen?;Ja.;Nein.;B
+22;D;22;DJ;yab;Sonja will Jana, die übrigens eine Oper komponieren will, im Urlaub necken.;Sie will Jana umgarnen.;Will Sonja laut dem ersten Satz Jana im Urlaub necken?;Ja.;Nein.;A
+23;D;23;DJ;ynd;Karl will Rolf, der übrigens an einem Gesangswettbewerb teilnehmen will, zur Abschlussfeier begleiten.;Er will in der Jury sitzen.;Ist Rolf Teil eines Reitturniers?;Ja.;Nein.;B
+24;D;24;DJ;yad;Cindy will Sonja, die übrigens eine Modelkarriere beginnen will, während eines Vortrags unterbrechen.;Sie will Sonja ausreden lassen.;Will Cindy laut dem ersten Satz Sonja während eines Vortrags unterbrechen?;Ja.;Nein.;A
+25;D;1;DR;mi;Luisa hat ruckzuck ein Gedicht vorgetragen.;Ja, das stimmt, aber es war doch nicht ruckzuck.;Hat Luisa ein Lied vorgesungen?;Ja.;Nein. ;B
+26;D;2;DR;mp;Elda hat holterdipolter eine Kiste abgestellt.;Nein, das stimmt nicht, es war doch nicht holterdipolter.;Hat Elda eine Kiste platziert?;Ja.;Nein. ;A
+27;D;3;DR;vi;Hopplahopp hat Anouk ein Zelt  abgebaut.;Ja, das stimmt, aber es war doch nicht hopplahopp.;Hat Anouk das Zelt aufgebaut?;Ja.;Nein. ;B
+28;D;4;DR;vp;Husch husch hat Lotta ein Gericht gekocht.;Nein, das stimmt nicht, es war doch nicht husch husch.;Hat Lotta gekocht?;Ja.;Nein. ;A
+29;D;5;DR;mi;Nina hat rums eine Tür zugeworfen.;Ja, das stimmt, aber es war doch nicht rums.;Hat Nina ein Fenster geschlossen?;Ja.;Nein. ;B
+30;D;6;DR;mp;Beate hat zappzarapp einen Schokoriegel eingesteckt.;Nein, das stimmt nicht, es war doch nicht  zappzarapp.;Hat Beate einen Schokoriegel genommen?;Ja.;Nein. ;A
+31;D;7;DR;vi;Tipp tapp hat Celine ein Haus verlassen. ;Ja, das stimmt, aber es war doch nicht tipp tapp.;Hat Celine die Gartenhütte verlassen?;Ja.;Nein. ;B
+32;D;8;DR;vp;Zack hat Kathrin ein Seil losgelassen.;Nein, das stimmt nicht, es war doch nicht zack.;Hat Kathrin ein Seil benutzt?;Ja.;Nein. ;A
+33;D;9;DR;mi;Luis hat ruckzuck ein Rätsel gelöst.;Ja, das stimmt, aber es war doch nicht ruckzuck.;Hat Luis Tetris gespielt?;Ja.;Nein. ;B
+34;D;10;DR;mp;Max hat holterdipolter einen Schrank aufgebaut.;Nein, das stimmt nicht, es war doch nicht holterdipolter.;Hat Max einen Schrank aufgebaut?;Ja.;Nein. ;A
+35;D;11;DR;vi;Hopplahopp hat Torben eine Decke aufgehängt.;Ja, das stimmt, aber es war doch nicht hopplahopp.;Hat Torben Wäsche gefaltet?;Ja.;Nein. ;B
+36;D;12;DR;vp;Husch husch hat Nico eine Hausaufgabe gemacht.;Nein, das stimmt nicht, es war doch nicht husch husch.;Hat Nico eine Hausaufgabe gemacht?;Ja.;Nein. ;A
+37;D;13;DR;mi;Tom hat rums ein Garagentor geschlossen.;Ja, das stimmt, aber es war doch nicht rums.;Hat Tom die Garage offen gelassen?;Ja.;Nein. ;B
+38;D;14;DR;mp;Lukas hat zappzarapp ein Geschenk mitgenommen.;Nein, das stimmt nicht, es war doch nicht  zappzarapp.;Hat Lukas ein Geschenk mitgenommen?;Ja.;Nein. ;A
+39;D;15;DR;vi;Tipp tapp hat Finn einen Flur durchquert.;Ja, das stimmt, aber es war doch nicht tipp tapp.;Hat Finn einen Wald durchquert?;Ja.;Nein. ;B
+40;D;16;DR;vp;Zack hat Peter einen Vorhang aufgezogen.;Nein, das stimmt nicht, es war doch nicht zack.;Hat Peter den Vorhang geöffnet?;Ja.;Nein. ;A
+41;D;17;DR;mi;Nadine hat ruckzuck ein T-Shirt zusammengelegt.;Ja, das stimmt, aber es war doch nicht ruckzuck.;Hat Nadine Hosen zusammengelegt?;Ja.;Nein. ;B
+42;D;18;DR;mp;Erik hat holterdipolter einen Fensterladen verriegelt.;Nein, das stimmt nicht, es war doch nicht holterdipolter.;Hat Erik den Fensterladen verriegelt?;Ja.;Nein. ;A
+43;D;19;DR;vi;Hopplahopp hat Meike ein Zimmer aufgeräumt.;Ja, das stimmt, aber es war doch nicht hopplahopp.;Hat Meike ein Zimmer gemietet?;Ja.;Nein. ;B
+44;D;20;DR;vp;Husch husch hat Elias ein Souvenir eingepackt.;Nein, das stimmt nicht, es war doch nicht husch husch.;Hat Elias ein Souvenir eingepackt?;Ja.;Nein. ;A
+45;D;21;DR;mi;Maria hat rums eine Box abgesetzt.;Ja, das stimmt, aber es war doch nicht rums.;Hat Maria die Box aufgehoben?;Ja.;Nein. ;B
+46;D;22;DR;mp;Noah hat zappzarapp einen Geldbeutel geklaut.;Nein, das stimmt nicht, es war doch nicht  zappzarapp.;Hat Noah einen Geldbeutel geklaut?;Ja.;Nein. ;A
+47;D;23;DR;vi;Tipp tapp hat Elena ein Schlafzimmer betreten.;Ja, das stimmt, aber es war doch nicht tipp tapp.;Hat Elena die Küche betreten?;Ja.;Nein. ;B
+48;D;24;DR;vp;Zack hat Felix einen Hebel betätigt.;Nein, das stimmt nicht, es war doch nicht zack.;Hat Felix den Hebel betätigt?;Ja.;Nein. ;A
+49;D;1;BH;gt;Marko möchte am Wochenende mit einer Gruppe von Leuten grillen. Genauer gesagt: Er wird eine große Feier veranstalten.;Nein, genauer fand ich die Information eigentlich nicht.;Will Marko etwas alleine unternehmen?;Ja.;Nein.;B
+50;D;2;BH;gs;Marie möchte im nächsten Jahr eine längere Reise machen. Genauer gesagt: Sie wird drei Monate reisen.;Nein, sie wird eigentlich länger unterwegs sein.;Will Marie verreisen?;Ja.;Nein.;A
+51;D;3;BH;gt;Tina kann heute Abend nicht. Genauer gesagt: Sie hat für heute Abend noch einiges vor.;Nein, genauer fand ich die Information eigentlich nicht.;Hat Tina vormittags Pläne?;Ja.;Nein.;B
+52;D;4;BH;gs;Thorsten hat sich beruflich neu orientiert. Genauer gesagt: Er hat seinen Job aufgegeben.;Nein, er hat eigentlich die Abteilung gewechselt.;Hat es eine Veränderung in Thorstens Berufsleben gegeben?;Ja.;Nein.;A
+53;D;5;BH;et;Daria wird sich bald wieder einen Hund zulegen. Weißt du: Sie vermisst die langen Spaziergänge.;Nein, das wusste ich eigentlich nicht.;Will Daria ein Katze adoptieren?;Ja.;Nein.;B
+54;D;6;BH;es;Daniel wird dieses Jahr nach Südafrika fliegen. Weißt du: Er wollte einfach mal etwas anderes sehen.;Nein, er besucht dort eigentlich Verwandte.;Fliegt Daniel nach Südafrika?;Ja.;Nein.;A
+55;D;7;BH;et;Alessandra fährt inzwischen mit dem Fahrrad zur Arbeit. Weißt du: Sie mag die Bewegung am Morgen.;Nein, das wusste ich eigentlich nicht.;Fährt Alessandra mit dem Auto zur Arbeit?;Ja.;Nein.;B
+56;D;8;BH;es;Alex wird sein Wohnzimmer neu einrichten. Weißt du: Er braucht einfach etwas Veränderung.;Nein, er hatte eigentlich einen Wasserschaden.;Wird Alex sein Wohnzimmer neu einrichten?;Ja.;Nein.;A
+57;D;9;BH;wt;Bob muss vor unserem Ausflug erst noch einkaufen. Was ich meine, ist: Er wird nicht pünktlich kommen.;Nein, das meinst du eigentlich gar nicht.;Geht Bob nach dem Ausflug einkaufen?;Ja.;Nein.;B
+58;D;10;BH;ws;Beate hat heute Morgen den frühen Bus verpasst. Was ich meine, ist: Sie kommt etwas später zur Arbeit.;Nein, sie wird es eigentlich noch pünktlich schaffen.;Hat Beate heute Morgen den Bus verpasst?;Ja.;Nein.;A
+59;D;11;BH;wt;Constantin hat seinen Spanischkurs absolviert. Was ich meine, ist: Er ist wirklich ein Sprachentalent.;Nein, das meinst du eigentlich gar nicht.;Hat Constantin einen Italienischkurs absolviert?;Ja.;Nein.;B
+60;D;12;BH;ws;Carla hat dieses Jahr schon 35 Überstunden gemacht. Was ich meine, ist: Sie braucht dringend Urlaub. ;Nein, sie braucht eigentlich einen anderen Job.;Hat Carla dieses Jahr schon 35 Überstunden gemacht?;Ja.;Nein.;A
+61;D;13;BH;ht;Elmar muss dringend sein Auto aufräumen. Seien wir ehrlich: Der Wagen sah schon mal besser aus.;Nein, ehrlich fand ich das eigentlich nicht.;Sollte Elmar sein Motorrad waschen?;Ja.;Nein.;B
+62;D;14;BH;hs;Ezra sollte öfter kochen. Seien wir ehrlich: Sie könnte sich besser ernähren.;Nein, sie isst eigentlich die meiste Zeit gesund.;Sollte Ezra öfter putzen?;Ja.;Nein.;B
+63;D;15;BH;ht;Felix sollte wieder mehr Sport machen. Seien wir ehrlich: Seine Kondition hat deutlich nachgelassen.;Nein, ehrlich fand ich das eigentlich nicht.;Sollte Felix mehr musizieren?;Ja.;Nein.;B
+64;D;16;BH;hs;Frederike müsste ihre Pflanzen besser pflegen. Seien wir ehrlich: Einige sehen etwas angeschlagen aus.;Nein, ihre Pflanzen sehen eigentlich sehr gut aus.;Hat Frederike Pflanzen?;Ja.;Nein.;A
+65;D;17;BH;kt;Gabriel wird für das Sommerfest einen Salat vorbereiten. Der Punkt ist: Er ist nicht der beste Koch.;Nein, es geht dir eigentlich um etwas anderes.;Bringt Gabriel Salat zum Sommerfest mit?;Ja.;Nein.;A
+66;D;18;BH;ks;Gemma wird dieses Jahr keine große Geburtstagsfeier veranstalten. Der Punkt ist: Sie mag keine großen Menschenmengen.;Nein, große Gruppen stören sie eigentlich gar nicht.;Feiert Gemma ihren Geburtstag dieses Jahr?;Ja.;Nein.;A
+67;D;19;BH;kt;Hendrik wird heute nicht mit ins Kino kommen. Der Punkt ist: Er hat den Rest der Woche Hausarrest.;Nein, es geht dir eigentlich um etwas anderes.;Kommt Hendrik mit ins Kino?;Ja.;Nein.;B
+68;D;20;BH;ks;Helen wird die Prüfung verschieben. Der Punkt ist: Sie braucht noch mehr Zeit für die Vorbereitung.;Nein, genug vorbereitet ist sie eigentlich schon.;Muss Helen eine Prüfung schreiben?;Ja.;Nein.;A
+69;D;21;BH;ut;Ian wird keine Pakete für andere Leute mehr annehmen. Um das ganz klar zu sagen: Die Nachbarn von rechts bestellen nicht wenig.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Wird Ian noch Pakete für andere Leute annehmen?;Ja.;Nein.;B
+70;D;22;BH;us;Isabell wird dieses Wochenende zu Hause bleiben. Um das ganz klar zu sagen: Sie ist im Moment etwas unpässlich.;Nein, sie war vorhin eigentlich noch fit.;Bleibt Isabell dieses Wochenende zuhause?;Ja.;Nein.;A
+71;D;23;BH;ut;Jochen wird seine Arbeitszeiten ändern. Um das ganz klar zu sagen: Die frühen Schichten sind etwas unpraktisch.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Behält Jochen seine Arbeitszeiten bei?;Ja.;Nein.;B
+72;D;24;BH;us;Janina wird künftig häufiger mit dem Zug fahren. Um das ganz klar zu sagen: Autofahren macht ihr derzeit wenig Spaß.;Nein, sie hat eigentlich derzeit keinen Führerschein.;Wird Janina in Zukunft häufiger mit dem Zug fahren?;Ja.;Nein.;A
+1;E;1;EJ;yad;Paul will Klaus, der übrigens nach England auswandern will, morgen treffen.;Er will Klaus anrufen.;Will Klaus laut dem ersten Satz nach Irland auswandern?;Ja.;Nein.;B
+2;E;2;EJ;xnb;Petra, die übrigens Alexa bei einer Verkehrskontrolle anhalten will, will ein Baumhaus bauen.;Sie will Petra durchwinken.;Will Alexa laut dem ersten Satz eine Verkehrskontrolle durchführen?;Ja.;Nein.;A
+3;E;3;EJ;xab;Luis, den übrigens Markus vom Flughafen abholen will, will den Rektorposten übernehmen.;Er will in den Ruhestand gehen.;Will Luis laut dem ersten Satz die Leitung eines Krankenhauses übernehmen?;Ja.;Nein.;B
+4;E;4;EJ;xnd;Sabrina, die übrigens Clara am Vormittag besuchen will, will ein Schloss erwerben.;Sie will Sabrina nur anrufen.;Will Clara laut dem ersten Satz Sabrina am Vormittag besuchen?;Ja.;Nein.;A
+5;E;5;EJ;xad;Ben, den übrigens Frederik beim Schulfest loben will, will einen Bausparvertrag abschließen.;Er will eine Versicherung abschließen.;Hat Ben ein Haus gekauft?;Ja.;Nein.;B
+6;E;6;EJ;ynb;Ines will Nina, die übrigens einen Sportwagen kaufen will, für Karneval schminken.;Sie will einen Wohnwagen ausbauen.;Will Ines laut dem ersten Satz jemanden für Karneval zurechtmachen?;Ja.;Nein.;A
+7;E;7;EJ;yab;Tom will Basti, der übrigens Moderator werden will, nächsten Sommer heiraten.;Er will die Hochzeit absagen.;Will Basti laut dem ersten Satz Schauspieler werden?;Ja.;Nein.;B
+8;E;8;EJ;ynd;Paulina will Anabel, die übrigens eine Reise nach Indien machen will, als Buchhalterin einstellen.;Sie will in Schweden zelten.;Kann Paulina Arbeitsplätze vergeben?;Ja.;Nein.;A
+9;E;9;EJ;yad;Justus will Dominik, der übrigens mit Delfinen schwimmen will, beim Fußballspiel anfeuern.;Er will Dominik ausbuhen.;Will Dominik laut dem ersten Satz mit Haien schwimmen?;Ja.;Nein.;B
+10;E;10;EJ;xnb;Lilli, die übrigens Julia als Handwerkerin empfehlen will, will Bürgermeisterin werden.;Sie will von Lilli abraten.;Will Julia laut dem ersten Satz eine Handwerkerin empfehlen?;Ja.;Nein.;A
+11;E;11;EJ;xab;Moritz, den übrigens Martin vor einer Prüfung beruhigen will, will auf die Malediven fliegen.;Er will eine Kreuzfahrt unternehmen.;Will Moritz laut dem ersten Satz nach Mallorca fliegen?;Ja.;Nein.;B
+12;E;12;EJ;xnd;Natascha, die übrigens Hanna beim Krafttraining unterstützen will, will eine Doktorarbeit schreiben.;Sie will Natascha allein trainieren lassen.;Will Hanna laut dem ersten Satz jemandem beim Krafttraining helfen?;Ja.;Nein.;A
+13;E;13;EJ;xad;Ingo, den übrigens Kai durch eine Burg führen will, will eine Vase töpfern.;Er will Seife herstellen.;Will Ingo eine Tasse töpfern?;Ja.;Nein.;B
+14;E;14;EJ;ynb;Lisa will Lea, die übrigens ein Museum besuchen will, im Atelier fotografieren.;Sie will am Strand spazieren gehen.;Will Lisa laut dem ersten Satz im Atelier fotografieren?;Ja.;Nein.;A
+15;E;15;EJ;yab;Lukas will Simon, der übrigens einen Pullover stricken will, nächste Woche befördern.;Er will Simon entlassen.;Will Simon laut dem ersten Satz eine Jacke stricken?;Ja.;Nein.;B
+16;E;16;EJ;ynd;Karla will Paula, die übrigens eine Kunstausstellung organisieren will, zur Geburtstagsfeier einladen.;Sie will einen Maskenball veranstalten.;Will Karla laut dem ersten Satz Paula zu einer Geburtstagsfeier einladen?;Ja.;Nein.;A
+17;E;17;EJ;yad;Tom will Peter, der übrigens eine Halskette basteln will, beim Klassenlehrer verpetzen.;Er will Peter decken.;Will Peter ein Armband kaufen?;Ja.;Nein.;B
+18;E;18;EJ;xnb;Simone, die übrigens Emily beim Wettrennen anspornen will, will ein Theaterstück inszenieren.;Sie will Simone vom Start abraten.;Will Emily laut dem ersten Satz jemanden bei einem Wettrennen anspornen?;Ja.;Nein.;A
+19;E;19;EJ;xab;Till, den übrigens Jonas beim Vereinsfest öffentlich loben will, will aus Argentinien zurückkommen.;Er will nach Kanada weiterreisen.;Will Till laut dem ersten Satz aus Brasilien zurückkommen?;Ja.;Nein.;B
+20;E;20;EJ;xnd;Maria, die übrigens Luisa auf der Arbeit kritisieren will, will einen Oldtimer ersteigern.;Sie will Maria loben.;Hat Luisa eine Arbeitsstelle?;Ja.;Nein.;A
+21;E;21;EJ;xad;Tim, den übrigens Andreas am Mittwoch mit einem Geschenk überraschen will, will einen Berg besteigen.;Er will einen Tauchgang absolvieren.;Will Tim laut dem ersten Satz einen Marathon laufen?;Ja.;Nein.;B
+22;E;22;EJ;ynb;Sonja will Jana, die übrigens eine Oper komponieren will, im Urlaub necken.;Sie will ein Rockalbum aufnehmen.;Will Sonja laut dem ersten Satz Jana im Urlaub necken?;Ja.;Nein.;A
+23;E;23;EJ;yab;Karl will Rolf, der übrigens an einem Gesangswettbewerb teilnehmen will, zur Abschlussfeier begleiten.;Er will Rolf nur bis zum Eingang bringen.;Ist Rolf Teil eines Reitturniers?;Ja.;Nein.;B
+24;E;24;EJ;ynd;Cindy will Sonja, die übrigens eine Modelkarriere beginnen will, während eines Vortrags unterbrechen.;Sie will als Fotografin arbeiten.;Will Cindy laut dem ersten Satz Sonja während eines Vortrags unterbrechen?;Ja.;Nein.;A
+25;E;1;AR;vp;Ruckzuck hat Luisa ein Gedicht vorgetragen.;Nein, das stimmt nicht, es war doch nicht ruckzuck.;Hat Luisa ein Lied vorgesungen?;Ja.;Nein. ;B
+26;E;2;AR;mi;Elda hat holterdipolter eine Kiste abgestellt.;Ja, das stimmt, aber es war doch nicht holterdipolter.;Hat Elda eine Kiste platziert?;Ja.;Nein. ;A
+27;E;3;AR;mp;Anouk hat hopplahopp ein  Zelt abgebaut.;Nein, das stimmt nicht, es war doch nicht hopplahopp.;Hat Anouk das Zelt aufgebaut?;Ja.;Nein. ;B
+28;E;4;AR;vi;Husch husch hat Lotta ein Gericht gekocht.;Ja, das stimmt, aber es war doch nicht husch husch.;Hat Lotta gekocht?;Ja.;Nein. ;A
+29;E;5;AR;vp;Rums hat Nina eine Tür zugeworfen.;Nein, das stimmt nicht, es war doch nicht rums.;Hat Nina ein Fenster geschlossen?;Ja.;Nein. ;B
+30;E;6;AR;mi;Beate hat zappzarapp einen Schokoriegel eingesteckt.;Ja, das stimmt, aber es war doch nicht  zappzarapp.;Hat Beate einen Schokoriegel genommen?;Ja.;Nein. ;A
+31;E;7;AR;mp;Celine hat tipp tapp ein Haus verlassen.;Nein, das stimmt nicht, es war doch nicht tipp tapp.;Hat Celine die Gartenhütte verlassen?;Ja.;Nein. ;B
+32;E;8;AR;vi;Zack hat Kathrin ein Seil losgelassen.;Ja, das stimmt, aber es war doch nicht zack.;Hat Kathrin ein Seil benutzt?;Ja.;Nein. ;A
+33;E;9;AR;vp;Ruckzuck hat Luis ein Rätsel gelöst.;Nein, das stimmt nicht, es war doch nicht ruckzuck.;Hat Luis Tetris gespielt?;Ja.;Nein. ;B
+34;E;10;AR;mi;Max hat holterdipolter einen Schrank aufgebaut.;Ja, das stimmt, aber es war doch nicht holterdipolter.;Hat Max einen Schrank aufgebaut?;Ja.;Nein. ;A
+35;E;11;AR;mp;Torben hat hopplahopp eine Decke aufgehängt.;Nein, das stimmt nicht, es war doch nicht hopplahopp.;Hat Torben Wäsche gefaltet?;Ja.;Nein. ;B
+36;E;12;AR;vi;Husch husch hat Nico eine Hausaufgabe gemacht.;Ja, das stimmt, aber es war doch nicht husch husch.;Hat Nico eine Hausaufgabe gemacht?;Ja.;Nein. ;A
+37;E;13;AR;vp;Rums hat Tom ein Garagentor geschlossen.;Nein, das stimmt nicht, es war doch nicht rums.;Hat Tom die Garage offen gelassen?;Ja.;Nein. ;B
+38;E;14;AR;mi;Lukas hat zappzarapp ein Geschenk mitgenommen.;Ja, das stimmt, aber es war doch nicht  zappzarapp.;Hat Lukas ein Geschenk mitgenommen?;Ja.;Nein. ;A
+39;E;15;AR;mp;Finn hat tipp tapp einen Flur durchquert.;Nein, das stimmt nicht, es war doch nicht tipp tapp.;Hat Finn einen Wald durchquert?;Ja.;Nein. ;B
+40;E;16;AR;vi;Zack hat Peter einen Vorhang aufgezogen.;Ja, das stimmt, aber es war doch nicht zack.;Hat Peter den Vorhang geöffnet?;Ja.;Nein. ;A
+41;E;17;AR;vp;Ruckzuck hat Nadine ein T-Shirt zusammengelegt.;Nein, das stimmt nicht, es war doch nicht ruckzuck.;Hat Nadine Hosen zusammengelegt?;Ja.;Nein. ;B
+42;E;18;AR;mi;Erik hat holterdipolter einen Fensterladen  verriegelt.;Ja, das stimmt, aber es war doch nicht holterdipolter.;Hat Erik den Fensterladen verriegelt?;Ja.;Nein. ;A
+43;E;19;AR;mp;Meike hat hopplahopp ein Zimmer aufgeräumt.;Nein, das stimmt nicht, es war doch nicht hopplahopp.;Hat Meike ein Zimmer gemietet?;Ja.;Nein. ;B
+44;E;20;AR;vi;Husch husch hat Elias ein Souvenir eingepackt.;Ja, das stimmt, aber es war doch nicht husch husch.;Hat Elias ein Souvenir eingepackt?;Ja.;Nein. ;A
+45;E;21;AR;vp;Rums hat Maria eine Box abgesetzt.;Nein, das stimmt nicht, es war doch nicht rums.;Hat Maria die Box aufgehoben?;Ja.;Nein. ;B
+46;E;22;AR;mi;Noah hat zappzarapp einen Geldbeutel geklaut.;Ja, das stimmt, aber es war doch nicht  zappzarapp.;Hat Noah einen Geldbeutel geklaut?;Ja.;Nein. ;A
+47;E;23;AR;mp;Elena hat tipp tapp ein Schlafzimmer betreten.;Nein, das stimmt nicht, es war doch nicht tipp tapp.;Hat Elena die Küche betreten?;Ja.;Nein. ;B
+48;E;24;AR;vi;Zack hat Felix einen Hebel betätigt.;Ja, das stimmt, aber es war doch nicht zack.;Hat Felix den Hebel betätigt?;Ja.;Nein. ;A
+49;E;1;AH;gs;Marko möchte am Wochenende mit einer Gruppe von Leuten grillen. Genauer gesagt: Er wird eine große Feier veranstalten.;Nein, groß wird die Feier eigentlich nicht.;Will Marko etwas alleine unternehmen?;Ja.;Nein.;B
+50;E;2;AH;gt;Marie möchte im nächsten Jahr eine längere Reise machen. Genauer gesagt: Sie wird drei Monate reisen.;Nein, genauer fand ich die Information eigentlich nicht.;Will Marie verreisen?;Ja.;Nein.;A
+51;E;3;AH;gs;Tina kann heute Abend nicht. Genauer gesagt: Sie hat für heute Abend noch einiges vor.;Nein, sie wollte eigentlich den Abend alleine zu Hause verbringen.;Hat Tina vormittags Pläne?;Ja.;Nein.;B
+52;E;4;AH;gt;Thorsten hat sich beruflich neu orientiert. Genauer gesagt: Er hat seinen Job aufgegeben.;Nein, genauer fand ich die Information eigentlich nicht.;Hat es eine Veränderung in Thorstens Berufsleben gegeben?;Ja.;Nein.;A
+53;E;5;AH;es;Daria wird sich bald wieder einen Hund zulegen. Weißt du: Sie vermisst die langen Spaziergänge.;Nein, sie vermisst eigentlich die Gesellschaft.;Will Daria ein Katze adoptieren?;Ja.;Nein.;B
+54;E;6;AH;et;Daniel wird dieses Jahr nach Südafrika fliegen. Weißt du: Er wollte einfach mal etwas anderes sehen.;Nein, das wusste ich eigentlich nicht.;Fliegt Daniel nach Südafrika?;Ja.;Nein.;A
+55;E;7;AH;es;Alessandra fährt inzwischen mit dem Fahrrad zur Arbeit. Weißt du: Sie mag die Bewegung am Morgen.;Nein, sie trainiert eigentlich für eine lange Radtour.;Fährt Alessandra mit dem Auto zur Arbeit?;Ja.;Nein.;B
+56;E;8;AH;et;Alex wird sein Wohnzimmer neu einrichten. Weißt du: Er braucht einfach etwas Veränderung.;Nein, das wusste ich eigentlich nicht.;Wird Alex sein Wohnzimmer neu einrichten?;Ja.;Nein.;A
+57;E;9;AH;ws;Bob muss vor unserem Ausflug erst noch einkaufen. Was ich meine, ist: Er wird nicht pünktlich kommen.;Nein, das schafft er eigentlich vorher noch.;Geht Bob nach dem Ausflug einkaufen?;Ja.;Nein.;B
+58;E;10;AH;wt;Beate hat heute Morgen den frühen Bus verpasst. Was ich meine, ist: Sie kommt etwas später zur Arbeit.;Nein, das meinst du eigentlich gar nicht.;Hat Beate heute Morgen den Bus verpasst?;Ja.;Nein.;A
+59;E;11;AH;ws;Constantin hat seinen Spanischkurs absolviert. Was ich meine, ist: Er ist wirklich ein Sprachentalent.;Nein, er spricht eigentlich nur zwei Sprachen;Hat Constantin einen Italienischkurs absolviert?;Ja.;Nein.;B
+60;E;12;AH;wt;Carla hat dieses Jahr schon 35 Überstunden gemacht. Was ich meine, ist: Sie braucht dringend Urlaub. ;Nein, das meinst du eigentlich gar nicht.;Hat Carla dieses Jahr schon 35 Überstunden gemacht?;Ja.;Nein.;A
+61;E;13;AH;hs;Elmar muss dringend sein Auto aufräumen. Seien wir ehrlich: Der Wagen sah schon mal besser aus.;Nein, der Wagen ist eigentlich in Ordnung.;Sollte Elmar sein Motorrad waschen?;Ja.;Nein.;B
+62;E;14;AH;ht;Ezra sollte öfter kochen. Seien wir ehrlich: Sie könnte sich besser ernähren.;Nein, ehrlich fand ich das eigentlich nicht.;Sollte Ezra öfter putzen?;Ja.;Nein.;B
+63;E;15;AH;hs;Felix sollte wieder mehr Sport machen. Seien wir ehrlich: Seine Kondition hat deutlich nachgelassen.;Nein, er hat eigentlich noch immer viel Ausdauer.;Sollte Felix mehr musizieren?;Ja.;Nein.;B
+64;E;16;AH;ht;Frederike müsste ihre Pflanzen besser pflegen. Seien wir ehrlich: Einige sehen etwas angeschlagen aus.;Nein, ehrlich fand ich das eigentlich nicht.;Hat Frederike Pflanzen?;Ja.;Nein.;A
+65;E;17;AH;ks;Gabriel wird für das Sommerfest einen Salat vorbereiten. Der Punkt ist: Er ist nicht der beste Koch.;Nein, er kann eigentlich gut kochen.;Bringt Gabriel Salat zum Sommerfest mit?;Ja.;Nein.;A
+66;E;18;AH;kt;Gemma wird dieses Jahr keine große Geburtstagsfeier veranstalten. Der Punkt ist: Sie mag keine großen Menschenmengen.;Nein, es geht dir eigentlich um etwas anderes.;Feiert Gemma ihren Geburtstag dieses Jahr?;Ja.;Nein.;A
+67;E;19;AH;ks;Hendrik wird heute nicht mit ins Kino kommen. Der Punkt ist: Er hat den Rest der Woche Hausarrest.;Nein, er hat eigentlich zwei Wochen Hausarrest.;Kommt Hendrik mit ins Kino?;Ja.;Nein.;B
+68;E;20;AH;kt;Helen wird die Prüfung verschieben. Der Punkt ist: Sie braucht noch mehr Zeit für die Vorbereitung.;Nein, es geht dir eigentlich um etwas anderes.;Muss Helen eine Prüfung schreiben?;Ja.;Nein.;A
+69;E;21;AH;us;Ian wird keine Pakete für andere Leute mehr annehmen. Um das ganz klar zu sagen: Die Nachbarn von rechts bestellen nicht wenig.;Nein, die Nachbarn von links bestellen eigentlich mehr.;Wird Ian noch Pakete für andere Leute annehmen?;Ja.;Nein.;B
+70;E;22;AH;ut;Isabell wird dieses Wochenende zu Hause bleiben. Um das ganz klar zu sagen: Sie ist im Moment etwas unpässlich.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Bleibt Isabell dieses Wochenende zuhause?;Ja.;Nein.;A
+71;E;23;AH;us;Jochen wird seine Arbeitszeiten ändern. Um das ganz klar zu sagen: Die frühen Schichten sind etwas unpraktisch.;Nein, die späten Schichten fand er eigentlich blöder.;Behält Jochen seine Arbeitszeiten bei?;Ja.;Nein.;B
+72;E;24;AH;ut;Janina wird künftig häufiger mit dem Zug fahren. Um das ganz klar zu sagen: Autofahren macht ihr derzeit wenig Spaß.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Wird Janina in Zukunft häufiger mit dem Zug fahren?;Ja.;Nein.;A
+1;F;1;FJ;ynd;Paul will Klaus, der übrigens nach England auswandern will, morgen treffen.;Er will nach Australien ziehen.;Will Klaus laut dem ersten Satz nach Irland auswandern?;Ja.;Nein.;B
+2;F;2;FJ;yad;Alexa will Petra, die übrigens ein Baumhaus bauen will, bei einer Verkehrskontrolle anhalten.;Sie will Petra durchwinken.;Will Alexa laut dem ersten Satz eine Verkehrskontrolle durchführen?;Ja.;Nein.;A
+3;F;3;FJ;xnb;Luis, den übrigens Markus vom Flughafen abholen will, will den Rektorposten übernehmen.;Er will Luis ein Taxi schicken.;Will Luis laut dem ersten Satz die Leitung eines Krankenhauses übernehmen?;Ja.;Nein.;B
+4;F;4;FJ;xab;Sabrina, die übrigens Clara am Vormittag besuchen will, will ein Schloss erwerben.;Sie will eine Villa kaufen.;Will Clara laut dem ersten Satz Sabrina am Vormittag besuchen?;Ja.;Nein.;A
+5;F;5;FJ;xnd;Ben, den übrigens Frederik beim Schulfest loben will, will einen Bausparvertrag abschließen.;Er will Ben kritisieren.;Hat Ben ein Haus gekauft?;Ja.;Nein.;B
+6;F;6;FJ;xad;Nina, die übrigens Ines für Karneval schminken will, will einen Sportwagen kaufen.;Sie will einen Wohnwagen ausbauen.;Will Ines laut dem ersten Satz jemanden für Karneval zurechtmachen?;Ja.;Nein.;A
+7;F;7;FJ;ynb;Tom will Basti, der übrigens Moderator werden will, nächsten Sommer heiraten.;Er will eine Pflegeausbildung anfangen.;Will Basti laut dem ersten Satz Schauspieler werden?;Ja.;Nein.;B
+8;F;8;FJ;yab;Paulina will Anabel, die übrigens eine Reise nach Indien machen will, als Buchhalterin einstellen.;Sie will Anabel eine Absage schicken.;Kann Paulina Arbeitsplätze vergeben?;Ja.;Nein.;A
+9;F;9;FJ;ynd;Justus will Dominik, der übrigens mit Delfinen schwimmen will, beim Fußballspiel anfeuern.;Er will Wale beobachten.;Will Dominik laut dem ersten Satz mit Haien schwimmen?;Ja.;Nein.;B
+10;F;10;FJ;yad;Julia will Lilli, die übrigens Bürgermeisterin werden will, als Handwerkerin empfehlen.;Sie will von Lilli abraten.;Will Julia laut dem ersten Satz eine Handwerkerin empfehlen?;Ja.;Nein.;A
+11;F;11;FJ;xnb;Moritz, den übrigens Martin vor einer Prüfung beruhigen will, will auf die Malediven fliegen.;Er will Moritz unter Druck setzen.;Will Moritz laut dem ersten Satz nach Mallorca fliegen?;Ja.;Nein.;B
+12;F;12;FJ;xab;Natascha, die übrigens Hanna beim Krafttraining unterstützen will, will eine Doktorarbeit schreiben.;Sie will einen Roman veröffentlichen.;Will Hanna laut dem ersten Satz jemandem beim Krafttraining helfen?;Ja.;Nein.;A
+13;F;13;FJ;xnd;Ingo, den übrigens Kai durch eine Burg führen will, will eine Vase töpfern.;Er will Ingo nur den Burghof zeigen.;Will Ingo eine Tasse töpfern?;Ja.;Nein.;B
+14;F;14;FJ;xad;Lea, die übrigens Lisa im Atelier fotografieren will, will ein Museum besuchen.;Sie will am Strand spazieren gehen.;Will Lisa laut dem ersten Satz im Atelier fotografieren?;Ja.;Nein.;A
+15;F;15;FJ;ynb;Lukas will Simon, der übrigens einen Pullover stricken will, nächste Woche befördern.;Er will einen Schal häkeln.;Will Simon laut dem ersten Satz eine Jacke stricken?;Ja.;Nein.;B
+16;F;16;FJ;yab;Karla will Paula, die übrigens eine Kunstausstellung organisieren will, zur Geburtstagsfeier einladen.;Sie will Paula ausladen.;Will Karla laut dem ersten Satz Paula zu einer Geburtstagsfeier einladen?;Ja.;Nein.;A
+17;F;17;FJ;ynd;Tom will Peter, der übrigens eine Halskette basteln will, beim Klassenlehrer verpetzen.;Er will Ohrringe anfertigen.;Will Peter ein Armband kaufen?;Ja.;Nein.;B
+18;F;18;FJ;yad;Emily will Simone, die übrigens ein Theaterstück inszenieren will, beim Wettrennen anspornen.;Sie will Simone vom Start abraten.;Will Emily laut dem ersten Satz jemanden bei einem Wettrennen anspornen?;Ja.;Nein.;A
+19;F;19;FJ;xnb;Till, den übrigens Jonas beim Vereinsfest öffentlich loben will, will aus Argentinien zurückkommen.;Er will Till öffentlich kritisieren.;Will Till laut dem ersten Satz aus Brasilien zurückkommen?;Ja.;Nein.;B
+20;F;20;FJ;xab;Maria, die übrigens Luisa auf der Arbeit kritisieren will, will einen Oldtimer ersteigern.;Sie will ein Segelboot mieten.;Hat Luisa eine Arbeitsstelle?;Ja.;Nein.;A
+21;F;21;FJ;xnd;Tim, den übrigens Andreas am Mittwoch mit einem Geschenk überraschen will, will einen Berg besteigen.;Er will Tim einen Streich spielen.;Will Tim laut dem ersten Satz einen Marathon laufen?;Ja.;Nein.;B
+22;F;22;FJ;xad;Jana, die übrigens Sonja im Urlaub necken will, will eine Oper komponieren.;Sie will ein Rockalbum aufnehmen.;Will Sonja laut dem ersten Satz Jana im Urlaub necken?;Ja.;Nein.;A
+23;F;23;FJ;ynb;Karl will Rolf, der übrigens an einem Gesangswettbewerb teilnehmen will, zur Abschlussfeier begleiten.;Er will in der Jury sitzen.;Ist Rolf Teil eines Reitturniers?;Ja.;Nein.;B
+24;F;24;FJ;yab;Cindy will Sonja, die übrigens eine Modelkarriere beginnen will, während eines Vortrags unterbrechen.;Sie will Sonja ausreden lassen.;Will Cindy laut dem ersten Satz Sonja während eines Vortrags unterbrechen?;Ja.;Nein.;A
+25;F;1;BR;vi;Ruckzuck hat Luisa ein Gedicht vorgetragen.;Ja, das stimmt, aber es war doch nicht ruckzuck.;Hat Luisa ein Lied vorgesungen?;Ja.;Nein. ;B
+26;F;2;BR;vp;Holterdipolter hat Elda eine Kiste abgestellt.;Nein, das stimmt nicht, es war doch nicht holterdipolter.;Hat Elda eine Kiste platziert?;Ja.;Nein. ;A
+27;F;3;BR;mi;Anouk hat hopplahopp ein Zelt abgebaut.;Ja, das stimmt, aber es war doch nicht hopplahopp.;Hat Anouk das Zelt aufgebaut?;Ja.;Nein. ;B
+28;F;4;BR;mp;Lotta hat husch husch ein Gericht gekocht.;Nein, das stimmt nicht, es war doch nicht husch husch.;Hat Lotta gekocht?;Ja.;Nein. ;A
+29;F;5;BR;vi;Rums hat Nina eine Tür zugeworfen.;Ja, das stimmt, aber es war doch nicht rums.;Hat Nina ein Fenster geschlossen?;Ja.;Nein. ;B
+30;F;6;BR;vp;Zappzarapp hat Beate einen Schokoriegel eingesteckt.;Nein, das stimmt nicht, es war doch nicht  zappzarapp.;Hat Beate einen Schokoriegel genommen?;Ja.;Nein. ;A
+31;F;7;BR;mi;Celine hat tipp tapp ein Haus verlassen.;Ja, das stimmt, aber es war doch nicht tipp tapp.;Hat Celine die Gartenhütte verlassen?;Ja.;Nein. ;B
+32;F;8;BR;mp;Kathrin hat zack ein Seil losgelassen.;Nein, das stimmt nicht, es war doch nicht zack.;Hat Kathrin ein Seil benutzt?;Ja.;Nein. ;A
+33;F;9;BR;vi;Ruckzuck hat Luis ein Rätsel gelöst.;Ja, das stimmt, aber es war doch nicht ruckzuck.;Hat Luis Tetris gespielt?;Ja.;Nein. ;B
+34;F;10;BR;vp;Holterdipolter hat Max einen Schrank aufgebaut.;Nein, das stimmt nicht, es war doch nicht holterdipolter.;Hat Max einen Schrank aufgebaut?;Ja.;Nein. ;A
+35;F;11;BR;mi;Torben hat hopplahopp eine Decke aufgehängt.;Ja, das stimmt, aber es war doch nicht hopplahopp.;Hat Torben Wäsche gefaltet?;Ja.;Nein. ;B
+36;F;12;BR;mp;Nico hat husch husch eine Hausaufgabe gemacht.;Nein, das stimmt nicht, es war doch nicht husch husch.;Hat Nico eine Hausaufgabe gemacht?;Ja.;Nein. ;A
+37;F;13;BR;vi;Rums hat Tom ein Garagentor geschlossen.;Ja, das stimmt, aber es war doch nicht rums.;Hat Tom die Garage offen gelassen?;Ja.;Nein. ;B
+38;F;14;BR;vp;Zappzarapp hat Lukas ein Geschenk mitgenommen.;Nein, das stimmt nicht, es war doch nicht  zappzarapp.;Hat Lukas ein Geschenk mitgenommen?;Ja.;Nein. ;A
+39;F;15;BR;mi;Finn hat tipp tapp einen Flur durchquert.;Ja, das stimmt, aber es war doch nicht tipp tapp.;Hat Finn einen Wald durchquert?;Ja.;Nein. ;B
+40;F;16;BR;mp;Peter hat zack einen Vorhang aufgezogen.;Nein, das stimmt nicht, es war doch nicht zack.;Hat Peter den Vorhang geöffnet?;Ja.;Nein. ;A
+41;F;17;BR;vi;Ruckzuck hat Nadine ein T-Shirt zusammengelegt.;Ja, das stimmt, aber es war doch nicht ruckzuck.;Hat Nadine Hosen zusammengelegt?;Ja.;Nein. ;B
+42;F;18;BR;vp;Holterdipolter hat Erik einen Fensterladen verriegelt.;Nein, das stimmt nicht, es war doch nicht holterdipolter.;Hat Erik den Fensterladen verriegelt?;Ja.;Nein. ;A
+43;F;19;BR;mi;Meike hat hopplahopp ein Zimmer aufgeräumt.;Ja, das stimmt, aber es war doch nicht hopplahopp.;Hat Meike ein Zimmer gemietet?;Ja.;Nein. ;B
+44;F;20;BR;mp;Elias hat husch husch ein Souvenir eingepackt.;Nein, das stimmt nicht, es war doch nicht husch husch.;Hat Elias ein Souvenir eingepackt?;Ja.;Nein. ;A
+45;F;21;BR;vi;Rums hat Maria eine Box abgesetzt.;Ja, das stimmt, aber es war doch nicht rums.;Hat Maria die Box aufgehoben?;Ja.;Nein. ;B
+46;F;22;BR;vp;Zappzarapp hat Noah einen Geldbeutel geklaut.;Nein, das stimmt nicht, es war doch nicht  zappzarapp.;Hat Noah einen Geldbeutel geklaut?;Ja.;Nein. ;A
+47;F;23;BR;mi;Elena hat tipp tapp ein Schlafzimmer betreten.;Ja, das stimmt, aber es war doch nicht tipp tapp.;Hat Elena die Küche betreten?;Ja.;Nein. ;B
+48;F;24;BR;mp;Felix hat zack einen Hebel betätigt.;Nein, das stimmt nicht, es war doch nicht zack.;Hat Felix den Hebel betätigt?;Ja.;Nein. ;A
+49;F;1;BH;gt;Marko möchte am Wochenende mit einer Gruppe von Leuten grillen. Genauer gesagt: Er wird eine große Feier veranstalten.;Nein, genauer fand ich die Information eigentlich nicht.;Will Marko etwas alleine unternehmen?;Ja.;Nein.;B
+50;F;2;BH;gs;Marie möchte im nächsten Jahr eine längere Reise machen. Genauer gesagt: Sie wird drei Monate reisen.;Nein, sie wird eigentlich länger unterwegs sein.;Will Marie verreisen?;Ja.;Nein.;A
+51;F;3;BH;gt;Tina kann heute Abend nicht. Genauer gesagt: Sie hat für heute Abend noch einiges vor.;Nein, genauer fand ich die Information eigentlich nicht.;Hat Tina vormittags Pläne?;Ja.;Nein.;B
+52;F;4;BH;gs;Thorsten hat sich beruflich neu orientiert. Genauer gesagt: Er hat seinen Job aufgegeben.;Nein, er hat eigentlich die Abteilung gewechselt.;Hat es eine Veränderung in Thorstens Berufsleben gegeben?;Ja.;Nein.;A
+53;F;5;BH;et;Daria wird sich bald wieder einen Hund zulegen. Weißt du: Sie vermisst die langen Spaziergänge.;Nein, das wusste ich eigentlich nicht.;Will Daria ein Katze adoptieren?;Ja.;Nein.;B
+54;F;6;BH;es;Daniel wird dieses Jahr nach Südafrika fliegen. Weißt du: Er wollte einfach mal etwas anderes sehen.;Nein, er besucht dort eigentlich Verwandte.;Fliegt Daniel nach Südafrika?;Ja.;Nein.;A
+55;F;7;BH;et;Alessandra fährt inzwischen mit dem Fahrrad zur Arbeit. Weißt du: Sie mag die Bewegung am Morgen.;Nein, das wusste ich eigentlich nicht.;Fährt Alessandra mit dem Auto zur Arbeit?;Ja.;Nein.;B
+56;F;8;BH;es;Alex wird sein Wohnzimmer neu einrichten. Weißt du: Er braucht einfach etwas Veränderung.;Nein, er hatte eigentlich einen Wasserschaden.;Wird Alex sein Wohnzimmer neu einrichten?;Ja.;Nein.;A
+57;F;9;BH;wt;Bob muss vor unserem Ausflug erst noch einkaufen. Was ich meine, ist: Er wird nicht pünktlich kommen.;Nein, das meinst du eigentlich gar nicht.;Geht Bob nach dem Ausflug einkaufen?;Ja.;Nein.;B
+58;F;10;BH;ws;Beate hat heute Morgen den frühen Bus verpasst. Was ich meine, ist: Sie kommt etwas später zur Arbeit.;Nein, sie wird es eigentlich noch pünktlich schaffen.;Hat Beate heute Morgen den Bus verpasst?;Ja.;Nein.;A
+59;F;11;BH;wt;Constantin hat seinen Spanischkurs absolviert. Was ich meine, ist: Er ist wirklich ein Sprachentalent.;Nein, das meinst du eigentlich gar nicht.;Hat Constantin einen Italienischkurs absolviert?;Ja.;Nein.;B
+60;F;12;BH;ws;Carla hat dieses Jahr schon 35 Überstunden gemacht. Was ich meine, ist: Sie braucht dringend Urlaub. ;Nein, sie braucht eigentlich einen anderen Job.;Hat Carla dieses Jahr schon 35 Überstunden gemacht?;Ja.;Nein.;A
+61;F;13;BH;ht;Elmar muss dringend sein Auto aufräumen. Seien wir ehrlich: Der Wagen sah schon mal besser aus.;Nein, ehrlich fand ich das eigentlich nicht.;Sollte Elmar sein Motorrad waschen?;Ja.;Nein.;B
+62;F;14;BH;hs;Ezra sollte öfter kochen. Seien wir ehrlich: Sie könnte sich besser ernähren.;Nein, sie isst eigentlich die meiste Zeit gesund.;Sollte Ezra öfter putzen?;Ja.;Nein.;B
+63;F;15;BH;ht;Felix sollte wieder mehr Sport machen. Seien wir ehrlich: Seine Kondition hat deutlich nachgelassen.;Nein, ehrlich fand ich das eigentlich nicht.;Sollte Felix mehr musizieren?;Ja.;Nein.;B
+64;F;16;BH;hs;Frederike müsste ihre Pflanzen besser pflegen. Seien wir ehrlich: Einige sehen etwas angeschlagen aus.;Nein, ihre Pflanzen sehen eigentlich sehr gut aus.;Hat Frederike Pflanzen?;Ja.;Nein.;A
+65;F;17;BH;kt;Gabriel wird für das Sommerfest einen Salat vorbereiten. Der Punkt ist: Er ist nicht der beste Koch.;Nein, es geht dir eigentlich um etwas anderes.;Bringt Gabriel Salat zum Sommerfest mit?;Ja.;Nein.;A
+66;F;18;BH;ks;Gemma wird dieses Jahr keine große Geburtstagsfeier veranstalten. Der Punkt ist: Sie mag keine großen Menschenmengen.;Nein, große Gruppen stören sie eigentlich gar nicht.;Feiert Gemma ihren Geburtstag dieses Jahr?;Ja.;Nein.;A
+67;F;19;BH;kt;Hendrik wird heute nicht mit ins Kino kommen. Der Punkt ist: Er hat den Rest der Woche Hausarrest.;Nein, es geht dir eigentlich um etwas anderes.;Kommt Hendrik mit ins Kino?;Ja.;Nein.;B
+68;F;20;BH;ks;Helen wird die Prüfung verschieben. Der Punkt ist: Sie braucht noch mehr Zeit für die Vorbereitung.;Nein, genug vorbereitet ist sie eigentlich schon.;Muss Helen eine Prüfung schreiben?;Ja.;Nein.;A
+69;F;21;BH;ut;Ian wird keine Pakete für andere Leute mehr annehmen. Um das ganz klar zu sagen: Die Nachbarn von rechts bestellen nicht wenig.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Wird Ian noch Pakete für andere Leute annehmen?;Ja.;Nein.;B
+70;F;22;BH;us;Isabell wird dieses Wochenende zu Hause bleiben. Um das ganz klar zu sagen: Sie ist im Moment etwas unpässlich.;Nein, sie war vorhin eigentlich noch fit.;Bleibt Isabell dieses Wochenende zuhause?;Ja.;Nein.;A
+71;F;23;BH;ut;Jochen wird seine Arbeitszeiten ändern. Um das ganz klar zu sagen: Die frühen Schichten sind etwas unpraktisch.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Behält Jochen seine Arbeitszeiten bei?;Ja.;Nein.;B
+72;F;24;BH;us;Janina wird künftig häufiger mit dem Zug fahren. Um das ganz klar zu sagen: Autofahren macht ihr derzeit wenig Spaß.;Nein, sie hat eigentlich derzeit keinen Führerschein.;Wird Janina in Zukunft häufiger mit dem Zug fahren?;Ja.;Nein.;A
+1;G;1;GJ;yab;Paul will Klaus, der übrigens nach England auswandern will, morgen treffen.;Er will Klaus anrufen.;Will Klaus laut dem ersten Satz nach Irland auswandern?;Ja.;Nein.;B
+2;G;2;GJ;ynd;Alexa will Petra, die übrigens ein Baumhaus bauen will, bei einer Verkehrskontrolle anhalten.;Sie will einen Apfelbaum pflanzen.;Will Alexa laut dem ersten Satz eine Verkehrskontrolle durchführen?;Ja.;Nein.;A
+3;G;3;GJ;yad;Markus will Luis, der übrigens den Rektorposten übernehmen will, vom Flughafen abholen.;Er will Luis ein Taxi schicken.;Will Luis laut dem ersten Satz die Leitung eines Krankenhauses übernehmen?;Ja.;Nein.;B
+4;G;4;GJ;xnb;Sabrina, die übrigens Clara am Vormittag besuchen will, will ein Schloss erwerben.;Sie will Sabrina nur anrufen.;Will Clara laut dem ersten Satz Sabrina am Vormittag besuchen?;Ja.;Nein.;A
+5;G;5;GJ;xab;Ben, den übrigens Frederik beim Schulfest loben will, will einen Bausparvertrag abschließen.;Er will eine Versicherung abschließen.;Hat Ben ein Haus gekauft?;Ja.;Nein.;B
+6;G;6;GJ;xnd;Nina, die übrigens Ines für Karneval schminken will, will einen Sportwagen kaufen.;Sie will Nina frisieren.;Will Ines laut dem ersten Satz jemanden für Karneval zurechtmachen?;Ja.;Nein.;A
+7;G;7;GJ;xad;Basti, den übrigens Tom nächsten Sommer heiraten will, will Moderator werden.;Er will eine Pflegeausbildung anfangen.;Will Basti laut dem ersten Satz Schauspieler werden?;Ja.;Nein.;B
+8;G;8;GJ;ynb;Paulina will Anabel, die übrigens eine Reise nach Indien machen will, als Buchhalterin einstellen.;Sie will in Schweden zelten.;Kann Paulina Arbeitsplätze vergeben?;Ja.;Nein.;A
+9;G;9;GJ;yab;Justus will Dominik, der übrigens mit Delfinen schwimmen will, beim Fußballspiel anfeuern.;Er will Dominik ausbuhen.;Will Dominik laut dem ersten Satz mit Haien schwimmen?;Ja.;Nein.;B
+10;G;10;GJ;ynd;Julia will Lilli, die übrigens Bürgermeisterin werden will, als Handwerkerin empfehlen.;Sie will im Gemeinderat bleiben.;Will Julia laut dem ersten Satz eine Handwerkerin empfehlen?;Ja.;Nein.;A
+11;G;11;GJ;yad;Martin will Moritz, der übrigens auf die Malediven fliegen will, vor einer Prüfung beruhigen.;Er will Moritz unter Druck setzen.;Will Moritz laut dem ersten Satz nach Mallorca fliegen?;Ja.;Nein.;B
+12;G;12;GJ;xnb;Natascha, die übrigens Hanna beim Krafttraining unterstützen will, will eine Doktorarbeit schreiben.;Sie will Natascha allein trainieren lassen.;Will Hanna laut dem ersten Satz jemandem beim Krafttraining helfen?;Ja.;Nein.;A
+13;G;13;GJ;xab;Ingo, den übrigens Kai durch eine Burg führen will, will eine Vase töpfern.;Er will Seife herstellen.;Will Ingo eine Tasse töpfern?;Ja.;Nein.;B
+14;G;14;GJ;xnd;Lea, die übrigens Lisa im Atelier fotografieren will, will ein Museum besuchen.;Sie will Lea malen.;Will Lisa laut dem ersten Satz im Atelier fotografieren?;Ja.;Nein.;A
+15;G;15;GJ;xad;Simon, den übrigens Lukas nächste Woche befördern will, will einen Pullover stricken.;Er will einen Schal häkeln.;Will Simon laut dem ersten Satz eine Jacke stricken?;Ja.;Nein.;B
+16;G;16;GJ;ynb;Karla will Paula, die übrigens eine Kunstausstellung organisieren will, zur Geburtstagsfeier einladen.;Sie will einen Maskenball veranstalten.;Will Karla laut dem ersten Satz Paula zu einer Geburtstagsfeier einladen?;Ja.;Nein.;A
+17;G;17;GJ;yab;Tom will Peter, der übrigens eine Halskette basteln will, beim Klassenlehrer verpetzen.;Er will Peter decken.;Will Peter ein Armband kaufen?;Ja.;Nein.;B
+18;G;18;GJ;ynd;Emily will Simone, die übrigens ein Theaterstück inszenieren will, beim Wettrennen anspornen.;Sie will eine Fernsehsendung drehen.;Will Emily laut dem ersten Satz jemanden bei einem Wettrennen anspornen?;Ja.;Nein.;A
+19;G;19;GJ;yad;Jonas will Till, der übrigens aus Argentinien zurückkommen will, beim Vereinsfest öffentlich loben.;Er will Till öffentlich kritisieren.;Will Till laut dem ersten Satz aus Brasilien zurückkommen?;Ja.;Nein.;B
+20;G;20;GJ;xnb;Maria, die übrigens Luisa auf der Arbeit kritisieren will, will einen Oldtimer ersteigern.;Sie will Maria loben.;Hat Luisa eine Arbeitsstelle?;Ja.;Nein.;A
+21;G;21;GJ;xab;Tim, den übrigens Andreas am Mittwoch mit einem Geschenk überraschen will, will einen Berg besteigen.;Er will einen Tauchgang absolvieren.;Will Tim laut dem ersten Satz einen Marathon laufen?;Ja.;Nein.;B
+22;G;22;GJ;xnd;Jana, die übrigens Sonja im Urlaub necken will, will eine Oper komponieren.;Sie will Jana umgarnen.;Will Sonja laut dem ersten Satz Jana im Urlaub necken?;Ja.;Nein.;A
+23;G;23;GJ;xad;Rolf, den übrigens Karl zur Abschlussfeier begleiten will, will an einem Gesangswettbewerb teilnehmen.;Er will in der Jury sitzen.;Ist Rolf Teil eines Reitturniers?;Ja.;Nein.;B
+24;G;24;GJ;ynb;Cindy will Sonja, die übrigens eine Modelkarriere beginnen will, während eines Vortrags unterbrechen.;Sie will als Fotografin arbeiten.;Will Cindy laut dem ersten Satz Sonja während eines Vortrags unterbrechen?;Ja.;Nein.;A
+25;G;1;CR;mp;Luisa hat ruckzuck ein Gedicht vorgetragen.;Nein, das stimmt nicht, es war doch nicht ruckzuck.;Hat Luisa ein Lied vorgesungen?;Ja.;Nein. ;B
+26;G;2;CR;vi;Holterdipolter hat Elda eine Kiste abgestellt.;Ja, das stimmt, aber es war doch nicht holterdipolter.;Hat Elda eine Kiste platziert?;Ja.;Nein. ;A
+27;G;3;CR;vp;Hopplahopp hat Anouk ein Zelt abgebaut.;Nein, das stimmt nicht, es war doch nicht hopplahopp.;Hat Anouk das Zelt aufgebaut?;Ja.;Nein. ;B
+28;G;4;CR;mi;Lotta hat husch husch ein Gericht gekocht.;Ja, das stimmt, aber es war doch nicht husch husch.;Hat Lotta gekocht?;Ja.;Nein. ;A
+29;G;5;CR;mp;Nina hat rums eine Tür zugeworfen.;Nein, das stimmt nicht, es war doch nicht rums.;Hat Nina ein Fenster geschlossen?;Ja.;Nein. ;B
+30;G;6;CR;vi;Zappzarapp hat Beate einen Schokoriegel eingesteckt.;Ja, das stimmt, aber es war doch nicht  zappzarapp.;Hat Beate einen Schokoriegel genommen?;Ja.;Nein. ;A
+31;G;7;CR;vp;Tipp tapp hat Celine ein Haus verlassen. ;Nein, das stimmt nicht, es war doch nicht tipp tapp.;Hat Celine die Gartenhütte verlassen?;Ja.;Nein. ;B
+32;G;8;CR;mi;Kathrin hat zack ein Seil losgelassen.;Ja, das stimmt, aber es war doch nicht zack.;Hat Kathrin ein Seil benutzt?;Ja.;Nein. ;A
+33;G;9;CR;mp;Luis hat ruckzuck ein Rätsel gelöst. ;Nein, das stimmt nicht, es war doch nicht ruckzuck.;Hat Luis Tetris gespielt?;Ja.;Nein. ;B
+34;G;10;CR;vi;Holterdipolter hat Max einen Schrank aufgebaut.;Ja, das stimmt, aber es war doch nicht holterdipolter.;Hat Max einen Schrank aufgebaut?;Ja.;Nein. ;A
+35;G;11;CR;vp;Hopplahopp hat Torben eine Decke aufgehängt.;Nein, das stimmt nicht, es war doch nicht hopplahopp.;Hat Torben Wäsche gefaltet?;Ja.;Nein. ;B
+36;G;12;CR;mi;Nico hat husch husch eine Hausaufgabe gemacht.;Ja, das stimmt, aber es war doch nicht husch husch.;Hat Nico eine Hausaufgabe gemacht?;Ja.;Nein. ;A
+37;G;13;CR;mp;Tom hat rums ein Garagentor geschlossen.;Nein, das stimmt nicht, es war doch nicht rums.;Hat Tom die Garage offen gelassen?;Ja.;Nein. ;B
+38;G;14;CR;vi;Zappzarapp hat Lukas ein Geschenk mitgenommen.;Ja, das stimmt, aber es war doch nicht  zappzarapp.;Hat Lukas ein Geschenk mitgenommen?;Ja.;Nein. ;A
+39;G;15;CR;vp;Tipp tapp hat Finn einen Flur durchquert.;Nein, das stimmt nicht, es war doch nicht tipp tapp.;Hat Finn einen Wald durchquert?;Ja.;Nein. ;B
+40;G;16;CR;mi;Peter hat zack einen Vorhang aufgezogen.;Ja, das stimmt, aber es war doch nicht zack.;Hat Peter den Vorhang geöffnet?;Ja.;Nein. ;A
+41;G;17;CR;mp;Nadine hat ruckzuck ein T-Shirt zusammengelegt.;Nein, das stimmt nicht, es war doch nicht ruckzuck.;Hat Nadine Hosen zusammengelegt?;Ja.;Nein. ;B
+42;G;18;CR;vi;Holterdipolter hat Erik einen Fensterladen verriegelt.;Ja, das stimmt, aber es war doch nicht holterdipolter.;Hat Erik den Fensterladen verriegelt?;Ja.;Nein. ;A
+43;G;19;CR;vp;Hopplahopp hat Meike ein Zimmer aufgeräumt.;Nein, das stimmt nicht, es war doch nicht hopplahopp.;Hat Meike ein Zimmer gemietet?;Ja.;Nein. ;B
+44;G;20;CR;mi;Elias hat husch husch ein Souvenir eingepackt.;Ja, das stimmt, aber es war doch nicht husch husch.;Hat Elias ein Souvenir eingepackt?;Ja.;Nein. ;A
+45;G;21;CR;mp;Maria hat rums eine Box abgesetzt.;Nein, das stimmt nicht, es war doch nicht rums.;Hat Maria die Box aufgehoben?;Ja.;Nein. ;B
+46;G;22;CR;vi;Zappzarapp hat Noah einen Geldbeutel geklaut.;Ja, das stimmt, aber es war doch nicht  zappzarapp.;Hat Noah einen Geldbeutel geklaut?;Ja.;Nein. ;A
+47;G;23;CR;vp;Tipp tapp hat Elena ein Schlafzimmer betreten.;Nein, das stimmt nicht, es war doch nicht tipp tapp.;Hat Elena die Küche betreten?;Ja.;Nein. ;B
+48;G;24;CR;mi;Felix hat zack einen Hebel betätigt.;Ja, das stimmt, aber es war doch nicht zack.;Hat Felix den Hebel betätigt?;Ja.;Nein. ;A
+49;G;1;AH;gs;Marko möchte am Wochenende mit einer Gruppe von Leuten grillen. Genauer gesagt: Er wird eine große Feier veranstalten.;Nein, groß wird die Feier eigentlich nicht.;Will Marko etwas alleine unternehmen?;Ja.;Nein.;B
+50;G;2;AH;gt;Marie möchte im nächsten Jahr eine längere Reise machen. Genauer gesagt: Sie wird drei Monate reisen.;Nein, genauer fand ich die Information eigentlich nicht.;Will Marie verreisen?;Ja.;Nein.;A
+51;G;3;AH;gs;Tina kann heute Abend nicht. Genauer gesagt: Sie hat für heute Abend noch einiges vor.;Nein, sie wollte eigentlich den Abend alleine zu Hause verbringen.;Hat Tina vormittags Pläne?;Ja.;Nein.;B
+52;G;4;AH;gt;Thorsten hat sich beruflich neu orientiert. Genauer gesagt: Er hat seinen Job aufgegeben.;Nein, genauer fand ich die Information eigentlich nicht.;Hat es eine Veränderung in Thorstens Berufsleben gegeben?;Ja.;Nein.;A
+53;G;5;AH;es;Daria wird sich bald wieder einen Hund zulegen. Weißt du: Sie vermisst die langen Spaziergänge.;Nein, sie vermisst eigentlich die Gesellschaft.;Will Daria ein Katze adoptieren?;Ja.;Nein.;B
+54;G;6;AH;et;Daniel wird dieses Jahr nach Südafrika fliegen. Weißt du: Er wollte einfach mal etwas anderes sehen.;Nein, das wusste ich eigentlich nicht.;Fliegt Daniel nach Südafrika?;Ja.;Nein.;A
+55;G;7;AH;es;Alessandra fährt inzwischen mit dem Fahrrad zur Arbeit. Weißt du: Sie mag die Bewegung am Morgen.;Nein, sie trainiert eigentlich für eine lange Radtour.;Fährt Alessandra mit dem Auto zur Arbeit?;Ja.;Nein.;B
+56;G;8;AH;et;Alex wird sein Wohnzimmer neu einrichten. Weißt du: Er braucht einfach etwas Veränderung.;Nein, das wusste ich eigentlich nicht.;Wird Alex sein Wohnzimmer neu einrichten?;Ja.;Nein.;A
+57;G;9;AH;ws;Bob muss vor unserem Ausflug erst noch einkaufen. Was ich meine, ist: Er wird nicht pünktlich kommen.;Nein, das schafft er eigentlich vorher noch.;Geht Bob nach dem Ausflug einkaufen?;Ja.;Nein.;B
+58;G;10;AH;wt;Beate hat heute Morgen den frühen Bus verpasst. Was ich meine, ist: Sie kommt etwas später zur Arbeit.;Nein, das meinst du eigentlich gar nicht.;Hat Beate heute Morgen den Bus verpasst?;Ja.;Nein.;A
+59;G;11;AH;ws;Constantin hat seinen Spanischkurs absolviert. Was ich meine, ist: Er ist wirklich ein Sprachentalent.;Nein, er spricht eigentlich nur zwei Sprachen;Hat Constantin einen Italienischkurs absolviert?;Ja.;Nein.;B
+60;G;12;AH;wt;Carla hat dieses Jahr schon 35 Überstunden gemacht. Was ich meine, ist: Sie braucht dringend Urlaub. ;Nein, das meinst du eigentlich gar nicht.;Hat Carla dieses Jahr schon 35 Überstunden gemacht?;Ja.;Nein.;A
+61;G;13;AH;hs;Elmar muss dringend sein Auto aufräumen. Seien wir ehrlich: Der Wagen sah schon mal besser aus.;Nein, der Wagen ist eigentlich in Ordnung.;Sollte Elmar sein Motorrad waschen?;Ja.;Nein.;B
+62;G;14;AH;ht;Ezra sollte öfter kochen. Seien wir ehrlich: Sie könnte sich besser ernähren.;Nein, ehrlich fand ich das eigentlich nicht.;Sollte Ezra öfter putzen?;Ja.;Nein.;B
+63;G;15;AH;hs;Felix sollte wieder mehr Sport machen. Seien wir ehrlich: Seine Kondition hat deutlich nachgelassen.;Nein, er hat eigentlich noch immer viel Ausdauer.;Sollte Felix mehr musizieren?;Ja.;Nein.;B
+64;G;16;AH;ht;Frederike müsste ihre Pflanzen besser pflegen. Seien wir ehrlich: Einige sehen etwas angeschlagen aus.;Nein, ehrlich fand ich das eigentlich nicht.;Hat Frederike Pflanzen?;Ja.;Nein.;A
+65;G;17;AH;ks;Gabriel wird für das Sommerfest einen Salat vorbereiten. Der Punkt ist: Er ist nicht der beste Koch.;Nein, er kann eigentlich gut kochen.;Bringt Gabriel Salat zum Sommerfest mit?;Ja.;Nein.;A
+66;G;18;AH;kt;Gemma wird dieses Jahr keine große Geburtstagsfeier veranstalten. Der Punkt ist: Sie mag keine großen Menschenmengen.;Nein, es geht dir eigentlich um etwas anderes.;Feiert Gemma ihren Geburtstag dieses Jahr?;Ja.;Nein.;A
+67;G;19;AH;ks;Hendrik wird heute nicht mit ins Kino kommen. Der Punkt ist: Er hat den Rest der Woche Hausarrest.;Nein, er hat eigentlich zwei Wochen Hausarrest.;Kommt Hendrik mit ins Kino?;Ja.;Nein.;B
+68;G;20;AH;kt;Helen wird die Prüfung verschieben. Der Punkt ist: Sie braucht noch mehr Zeit für die Vorbereitung.;Nein, es geht dir eigentlich um etwas anderes.;Muss Helen eine Prüfung schreiben?;Ja.;Nein.;A
+69;G;21;AH;us;Ian wird keine Pakete für andere Leute mehr annehmen. Um das ganz klar zu sagen: Die Nachbarn von rechts bestellen nicht wenig.;Nein, die Nachbarn von links bestellen eigentlich mehr.;Wird Ian noch Pakete für andere Leute annehmen?;Ja.;Nein.;B
+70;G;22;AH;ut;Isabell wird dieses Wochenende zu Hause bleiben. Um das ganz klar zu sagen: Sie ist im Moment etwas unpässlich.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Bleibt Isabell dieses Wochenende zuhause?;Ja.;Nein.;A
+71;G;23;AH;us;Jochen wird seine Arbeitszeiten ändern. Um das ganz klar zu sagen: Die frühen Schichten sind etwas unpraktisch.;Nein, die späten Schichten fand er eigentlich blöder.;Behält Jochen seine Arbeitszeiten bei?;Ja.;Nein.;B
+72;G;24;AH;ut;Janina wird künftig häufiger mit dem Zug fahren. Um das ganz klar zu sagen: Autofahren macht ihr derzeit wenig Spaß.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Wird Janina in Zukunft häufiger mit dem Zug fahren?;Ja.;Nein.;A
+1;H;1;HJ;ynb;Paul will Klaus, der übrigens nach England auswandern will, morgen treffen.;Er will nach Australien ziehen.;Will Klaus laut dem ersten Satz nach Irland auswandern?;Ja.;Nein.;B
+2;H;2;HJ;yab;Alexa will Petra, die übrigens ein Baumhaus bauen will, bei einer Verkehrskontrolle anhalten.;Sie will Petra durchwinken.;Will Alexa laut dem ersten Satz eine Verkehrskontrolle durchführen?;Ja.;Nein.;A
+3;H;3;HJ;ynd;Markus will Luis, der übrigens den Rektorposten übernehmen will, vom Flughafen abholen.;Er will in den Ruhestand gehen.;Will Luis laut dem ersten Satz die Leitung eines Krankenhauses übernehmen?;Ja.;Nein.;B
+4;H;4;HJ;yad;Clara will Sabrina, die übrigens ein Schloss erwerben will, am Vormittag besuchen.;Sie will Sabrina nur anrufen.;Will Clara laut dem ersten Satz Sabrina am Vormittag besuchen?;Ja.;Nein.;A
+5;H;5;HJ;xnb;Ben, den übrigens Frederik beim Schulfest loben will, will einen Bausparvertrag abschließen.;Er will Ben kritisieren.;Hat Ben ein Haus gekauft?;Ja.;Nein.;B
+6;H;6;HJ;xab;Nina, die übrigens Ines für Karneval schminken will, will einen Sportwagen kaufen.;Sie will einen Wohnwagen ausbauen.;Will Ines laut dem ersten Satz jemanden für Karneval zurechtmachen?;Ja.;Nein.;A
+7;H;7;HJ;xnd;Basti, den übrigens Tom nächsten Sommer heiraten will, will Moderator werden.;Er will die Hochzeit absagen.;Will Basti laut dem ersten Satz Schauspieler werden?;Ja.;Nein.;B
+8;H;8;HJ;xad;Anabel, die übrigens Paulina als Buchhalterin einstellen will, will eine Reise nach Indien machen.;Sie will in Schweden zelten.;Kann Paulina Arbeitsplätze vergeben?;Ja.;Nein.;A
+9;H;9;HJ;ynb;Justus will Dominik, der übrigens mit Delfinen schwimmen will, beim Fußballspiel anfeuern.;Er will Wale beobachten.;Will Dominik laut dem ersten Satz mit Haien schwimmen?;Ja.;Nein.;B
+10;H;10;HJ;yab;Julia will Lilli, die übrigens Bürgermeisterin werden will, als Handwerkerin empfehlen.;Sie will von Lilli abraten.;Will Julia laut dem ersten Satz eine Handwerkerin empfehlen?;Ja.;Nein.;A
+11;H;11;HJ;ynd;Martin will Moritz, der übrigens auf die Malediven fliegen will, vor einer Prüfung beruhigen.;Er will eine Kreuzfahrt unternehmen.;Will Moritz laut dem ersten Satz nach Mallorca fliegen?;Ja.;Nein.;B
+12;H;12;HJ;yad;Hanna will Natascha, die übrigens eine Doktorarbeit schreiben will, beim Krafttraining unterstützen.;Sie will Natascha allein trainieren lassen.;Will Hanna laut dem ersten Satz jemandem beim Krafttraining helfen?;Ja.;Nein.;A
+13;H;13;HJ;xnb;Ingo, den übrigens Kai durch eine Burg führen will, will eine Vase töpfern.;Er will Ingo nur den Burghof zeigen.;Will Ingo eine Tasse töpfern?;Ja.;Nein.;B
+14;H;14;HJ;xab;Lea, die übrigens Lisa im Atelier fotografieren will, will ein Museum besuchen.;Sie will am Strand spazieren gehen.;Will Lisa laut dem ersten Satz im Atelier fotografieren?;Ja.;Nein.;A
+15;H;15;HJ;xnd;Simon, den übrigens Lukas nächste Woche befördern will, will einen Pullover stricken.;Er will Simon entlassen.;Will Simon laut dem ersten Satz eine Jacke stricken?;Ja.;Nein.;B
+16;H;16;HJ;xad;Paula, die übrigens Karla zur Geburtstagsfeier einladen will, will eine Kunstausstellung organisieren.;Sie will einen Maskenball veranstalten.;Will Karla laut dem ersten Satz Paula zu einer Geburtstagsfeier einladen?;Ja.;Nein.;A
+17;H;17;HJ;ynb;Tom will Peter, der übrigens eine Halskette basteln will, beim Klassenlehrer verpetzen.;Er will Ohrringe anfertigen.;Will Peter ein Armband kaufen?;Ja.;Nein.;B
+18;H;18;HJ;yab;Emily will Simone, die übrigens ein Theaterstück inszenieren will, beim Wettrennen anspornen.;Sie will Simone vom Start abraten.;Will Emily laut dem ersten Satz jemanden bei einem Wettrennen anspornen?;Ja.;Nein.;A
+19;H;19;HJ;ynd;Jonas will Till, der übrigens aus Argentinien zurückkommen will, beim Vereinsfest öffentlich loben.;Er will nach Kanada weiterreisen.;Will Till laut dem ersten Satz aus Brasilien zurückkommen?;Ja.;Nein.;B
+20;H;20;HJ;yad;Luisa will Maria, die übrigens einen Oldtimer ersteigern will, auf der Arbeit kritisieren.;Sie will Maria loben.;Hat Luisa eine Arbeitsstelle?;Ja.;Nein.;A
+21;H;21;HJ;xnb;Tim, den übrigens Andreas am Mittwoch mit einem Geschenk überraschen will, will einen Berg besteigen.;Er will Tim einen Streich spielen.;Will Tim laut dem ersten Satz einen Marathon laufen?;Ja.;Nein.;B
+22;H;22;HJ;xab;Jana, die übrigens Sonja im Urlaub necken will, will eine Oper komponieren.;Sie will ein Rockalbum aufnehmen.;Will Sonja laut dem ersten Satz Jana im Urlaub necken?;Ja.;Nein.;A
+23;H;23;HJ;xnd;Rolf, den übrigens Karl zur Abschlussfeier begleiten will, will an einem Gesangswettbewerb teilnehmen.;Er will Rolf nur bis zum Eingang bringen.;Ist Rolf Teil eines Reitturniers?;Ja.;Nein.;B
+24;H;24;HJ;xad;Sonja, die übrigens Cindy während eines Vortrags unterbrechen will, will eine Modelkarriere beginnen.;Sie will als Fotografin arbeiten.;Will Cindy laut dem ersten Satz Sonja während eines Vortrags unterbrechen?;Ja.;Nein.;A
+25;H;1;DR;mi;Luisa hat ruckzuck ein Gedicht vorgetragen.;Ja, das stimmt, aber es war doch nicht ruckzuck.;Hat Luisa ein Lied vorgesungen?;Ja.;Nein. ;B
+26;H;2;DR;mp;Elda hat holterdipolter eine Kiste abgestellt.;Nein, das stimmt nicht, es war doch nicht holterdipolter.;Hat Elda eine Kiste platziert?;Ja.;Nein. ;A
+27;H;3;DR;vi;Hopplahopp hat Anouk ein Zelt  abgebaut.;Ja, das stimmt, aber es war doch nicht hopplahopp.;Hat Anouk das Zelt aufgebaut?;Ja.;Nein. ;B
+28;H;4;DR;vp;Husch husch hat Lotta ein Gericht gekocht.;Nein, das stimmt nicht, es war doch nicht husch husch.;Hat Lotta gekocht?;Ja.;Nein. ;A
+29;H;5;DR;mi;Nina hat rums eine Tür zugeworfen.;Ja, das stimmt, aber es war doch nicht rums.;Hat Nina ein Fenster geschlossen?;Ja.;Nein. ;B
+30;H;6;DR;mp;Beate hat zappzarapp einen Schokoriegel eingesteckt.;Nein, das stimmt nicht, es war doch nicht  zappzarapp.;Hat Beate einen Schokoriegel genommen?;Ja.;Nein. ;A
+31;H;7;DR;vi;Tipp tapp hat Celine ein Haus verlassen. ;Ja, das stimmt, aber es war doch nicht tipp tapp.;Hat Celine die Gartenhütte verlassen?;Ja.;Nein. ;B
+32;H;8;DR;vp;Zack hat Kathrin ein Seil losgelassen.;Nein, das stimmt nicht, es war doch nicht zack.;Hat Kathrin ein Seil benutzt?;Ja.;Nein. ;A
+33;H;9;DR;mi;Luis hat ruckzuck ein Rätsel gelöst.;Ja, das stimmt, aber es war doch nicht ruckzuck.;Hat Luis Tetris gespielt?;Ja.;Nein. ;B
+34;H;10;DR;mp;Max hat holterdipolter einen Schrank aufgebaut.;Nein, das stimmt nicht, es war doch nicht holterdipolter.;Hat Max einen Schrank aufgebaut?;Ja.;Nein. ;A
+35;H;11;DR;vi;Hopplahopp hat Torben eine Decke aufgehängt.;Ja, das stimmt, aber es war doch nicht hopplahopp.;Hat Torben Wäsche gefaltet?;Ja.;Nein. ;B
+36;H;12;DR;vp;Husch husch hat Nico eine Hausaufgabe gemacht.;Nein, das stimmt nicht, es war doch nicht husch husch.;Hat Nico eine Hausaufgabe gemacht?;Ja.;Nein. ;A
+37;H;13;DR;mi;Tom hat rums ein Garagentor geschlossen.;Ja, das stimmt, aber es war doch nicht rums.;Hat Tom die Garage offen gelassen?;Ja.;Nein. ;B
+38;H;14;DR;mp;Lukas hat zappzarapp ein Geschenk mitgenommen.;Nein, das stimmt nicht, es war doch nicht  zappzarapp.;Hat Lukas ein Geschenk mitgenommen?;Ja.;Nein. ;A
+39;H;15;DR;vi;Tipp tapp hat Finn einen Flur durchquert.;Ja, das stimmt, aber es war doch nicht tipp tapp.;Hat Finn einen Wald durchquert?;Ja.;Nein. ;B
+40;H;16;DR;vp;Zack hat Peter einen Vorhang aufgezogen.;Nein, das stimmt nicht, es war doch nicht zack.;Hat Peter den Vorhang geöffnet?;Ja.;Nein. ;A
+41;H;17;DR;mi;Nadine hat ruckzuck ein T-Shirt zusammengelegt.;Ja, das stimmt, aber es war doch nicht ruckzuck.;Hat Nadine Hosen zusammengelegt?;Ja.;Nein. ;B
+42;H;18;DR;mp;Erik hat holterdipolter einen Fensterladen verriegelt.;Nein, das stimmt nicht, es war doch nicht holterdipolter.;Hat Erik den Fensterladen verriegelt?;Ja.;Nein. ;A
+43;H;19;DR;vi;Hopplahopp hat Meike ein Zimmer aufgeräumt.;Ja, das stimmt, aber es war doch nicht hopplahopp.;Hat Meike ein Zimmer gemietet?;Ja.;Nein. ;B
+44;H;20;DR;vp;Husch husch hat Elias ein Souvenir eingepackt.;Nein, das stimmt nicht, es war doch nicht husch husch.;Hat Elias ein Souvenir eingepackt?;Ja.;Nein. ;A
+45;H;21;DR;mi;Maria hat rums eine Box abgesetzt.;Ja, das stimmt, aber es war doch nicht rums.;Hat Maria die Box aufgehoben?;Ja.;Nein. ;B
+46;H;22;DR;mp;Noah hat zappzarapp einen Geldbeutel geklaut.;Nein, das stimmt nicht, es war doch nicht  zappzarapp.;Hat Noah einen Geldbeutel geklaut?;Ja.;Nein. ;A
+47;H;23;DR;vi;Tipp tapp hat Elena ein Schlafzimmer betreten.;Ja, das stimmt, aber es war doch nicht tipp tapp.;Hat Elena die Küche betreten?;Ja.;Nein. ;B
+48;H;24;DR;vp;Zack hat Felix einen Hebel betätigt.;Nein, das stimmt nicht, es war doch nicht zack.;Hat Felix den Hebel betätigt?;Ja.;Nein. ;A
+49;H;1;BH;gt;Marko möchte am Wochenende mit einer Gruppe von Leuten grillen. Genauer gesagt: Er wird eine große Feier veranstalten.;Nein, genauer fand ich die Information eigentlich nicht.;Will Marko etwas alleine unternehmen?;Ja.;Nein.;B
+50;H;2;BH;gs;Marie möchte im nächsten Jahr eine längere Reise machen. Genauer gesagt: Sie wird drei Monate reisen.;Nein, sie wird eigentlich länger unterwegs sein.;Will Marie verreisen?;Ja.;Nein.;A
+51;H;3;BH;gt;Tina kann heute Abend nicht. Genauer gesagt: Sie hat für heute Abend noch einiges vor.;Nein, genauer fand ich die Information eigentlich nicht.;Hat Tina vormittags Pläne?;Ja.;Nein.;B
+52;H;4;BH;gs;Thorsten hat sich beruflich neu orientiert. Genauer gesagt: Er hat seinen Job aufgegeben.;Nein, er hat eigentlich die Abteilung gewechselt.;Hat es eine Veränderung in Thorstens Berufsleben gegeben?;Ja.;Nein.;A
+53;H;5;BH;et;Daria wird sich bald wieder einen Hund zulegen. Weißt du: Sie vermisst die langen Spaziergänge.;Nein, das wusste ich eigentlich nicht.;Will Daria ein Katze adoptieren?;Ja.;Nein.;B
+54;H;6;BH;es;Daniel wird dieses Jahr nach Südafrika fliegen. Weißt du: Er wollte einfach mal etwas anderes sehen.;Nein, er besucht dort eigentlich Verwandte.;Fliegt Daniel nach Südafrika?;Ja.;Nein.;A
+55;H;7;BH;et;Alessandra fährt inzwischen mit dem Fahrrad zur Arbeit. Weißt du: Sie mag die Bewegung am Morgen.;Nein, das wusste ich eigentlich nicht.;Fährt Alessandra mit dem Auto zur Arbeit?;Ja.;Nein.;B
+56;H;8;BH;es;Alex wird sein Wohnzimmer neu einrichten. Weißt du: Er braucht einfach etwas Veränderung.;Nein, er hatte eigentlich einen Wasserschaden.;Wird Alex sein Wohnzimmer neu einrichten?;Ja.;Nein.;A
+57;H;9;BH;wt;Bob muss vor unserem Ausflug erst noch einkaufen. Was ich meine, ist: Er wird nicht pünktlich kommen.;Nein, das meinst du eigentlich gar nicht.;Geht Bob nach dem Ausflug einkaufen?;Ja.;Nein.;B
+58;H;10;BH;ws;Beate hat heute Morgen den frühen Bus verpasst. Was ich meine, ist: Sie kommt etwas später zur Arbeit.;Nein, sie wird es eigentlich noch pünktlich schaffen.;Hat Beate heute Morgen den Bus verpasst?;Ja.;Nein.;A
+59;H;11;BH;wt;Constantin hat seinen Spanischkurs absolviert. Was ich meine, ist: Er ist wirklich ein Sprachentalent.;Nein, das meinst du eigentlich gar nicht.;Hat Constantin einen Italienischkurs absolviert?;Ja.;Nein.;B
+60;H;12;BH;ws;Carla hat dieses Jahr schon 35 Überstunden gemacht. Was ich meine, ist: Sie braucht dringend Urlaub. ;Nein, sie braucht eigentlich einen anderen Job.;Hat Carla dieses Jahr schon 35 Überstunden gemacht?;Ja.;Nein.;A
+61;H;13;BH;ht;Elmar muss dringend sein Auto aufräumen. Seien wir ehrlich: Der Wagen sah schon mal besser aus.;Nein, ehrlich fand ich das eigentlich nicht.;Sollte Elmar sein Motorrad waschen?;Ja.;Nein.;B
+62;H;14;BH;hs;Ezra sollte öfter kochen. Seien wir ehrlich: Sie könnte sich besser ernähren.;Nein, sie isst eigentlich die meiste Zeit gesund.;Sollte Ezra öfter putzen?;Ja.;Nein.;B
+63;H;15;BH;ht;Felix sollte wieder mehr Sport machen. Seien wir ehrlich: Seine Kondition hat deutlich nachgelassen.;Nein, ehrlich fand ich das eigentlich nicht.;Sollte Felix mehr musizieren?;Ja.;Nein.;B
+64;H;16;BH;hs;Frederike müsste ihre Pflanzen besser pflegen. Seien wir ehrlich: Einige sehen etwas angeschlagen aus.;Nein, ihre Pflanzen sehen eigentlich sehr gut aus.;Hat Frederike Pflanzen?;Ja.;Nein.;A
+65;H;17;BH;kt;Gabriel wird für das Sommerfest einen Salat vorbereiten. Der Punkt ist: Er ist nicht der beste Koch.;Nein, es geht dir eigentlich um etwas anderes.;Bringt Gabriel Salat zum Sommerfest mit?;Ja.;Nein.;A
+66;H;18;BH;ks;Gemma wird dieses Jahr keine große Geburtstagsfeier veranstalten. Der Punkt ist: Sie mag keine großen Menschenmengen.;Nein, große Gruppen stören sie eigentlich gar nicht.;Feiert Gemma ihren Geburtstag dieses Jahr?;Ja.;Nein.;A
+67;H;19;BH;kt;Hendrik wird heute nicht mit ins Kino kommen. Der Punkt ist: Er hat den Rest der Woche Hausarrest.;Nein, es geht dir eigentlich um etwas anderes.;Kommt Hendrik mit ins Kino?;Ja.;Nein.;B
+68;H;20;BH;ks;Helen wird die Prüfung verschieben. Der Punkt ist: Sie braucht noch mehr Zeit für die Vorbereitung.;Nein, genug vorbereitet ist sie eigentlich schon.;Muss Helen eine Prüfung schreiben?;Ja.;Nein.;A
+69;H;21;BH;ut;Ian wird keine Pakete für andere Leute mehr annehmen. Um das ganz klar zu sagen: Die Nachbarn von rechts bestellen nicht wenig.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Wird Ian noch Pakete für andere Leute annehmen?;Ja.;Nein.;B
+70;H;22;BH;us;Isabell wird dieses Wochenende zu Hause bleiben. Um das ganz klar zu sagen: Sie ist im Moment etwas unpässlich.;Nein, sie war vorhin eigentlich noch fit.;Bleibt Isabell dieses Wochenende zuhause?;Ja.;Nein.;A
+71;H;23;BH;ut;Jochen wird seine Arbeitszeiten ändern. Um das ganz klar zu sagen: Die frühen Schichten sind etwas unpraktisch.;Nein, ganz klar fand ich das eigentlich nicht gesagt.;Behält Jochen seine Arbeitszeiten bei?;Ja.;Nein.;B
+72;H;24;BH;us;Janina wird künftig häufiger mit dem Zug fahren. Um das ganz klar zu sagen: Autofahren macht ihr derzeit wenig Spaß.;Nein, sie hat eigentlich derzeit keinen Führerschein.;Wird Janina in Zukunft häufiger mit dem Zug fahren?;Ja.;Nein.;A
