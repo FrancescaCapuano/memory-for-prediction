@@ -1,0 +1,70 @@
+Linear mixed model fit by REML. t-tests use Satterthwaite's method [
+lmerModLmerTest]
+Formula: rating ~ particle * content * at_issueness + (1 + content * particle *  
+    at_issueness | submission_id) + (1 + content | item)
+   Data: data
+
+REML criterion at convergence: 6904.2
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-3.5681 -0.5491  0.0946  0.6205  3.1442 
+
+Random effects:
+ Groups        Name                                    Variance Std.Dev. Corr 
+ submission_id (Intercept)                             0.60018  0.7747        
+               contenttwo                              0.11092  0.3330   -0.10
+               particledoch                            0.09869  0.3141   -0.52
+               at_issuenessnai                         0.22541  0.4748   -0.37
+               contenttwo:particledoch                 0.15517  0.3939    0.12
+               contenttwo:at_issuenessnai              0.43012  0.6558    0.05
+               particledoch:at_issuenessnai            0.13339  0.3652    0.22
+               contenttwo:particledoch:at_issuenessnai 0.63508  0.7969    0.01
+ item          (Intercept)                             0.03907  0.1977        
+               contenttwo                              0.01514  0.1230   -0.73
+ Residual                                              0.63793  0.7987        
+                                     
+                                     
+                                     
+  0.42                               
+ -0.16 -0.22                         
+ -0.76 -0.41  0.36                   
+ -0.34  0.22 -0.47  0.24             
+  0.41  0.56 -0.59 -0.37  0.45       
+  0.22 -0.51  0.30 -0.22 -0.87 -0.57 
+                                     
+                                     
+                                     
+Number of obs: 2607, groups:  submission_id, 110; item, 24
+
+Fixed effects:
+                                         Estimate Std. Error        df t value
+(Intercept)                               3.46121    0.09532 116.21157  36.312
+particledoch                              0.33673    0.07001 192.48038   4.810
+contenttwo                               -0.05330    0.07497  84.99589  -0.711
+at_issuenessnai                          -0.34615    0.07833 120.54830  -4.419
+particledoch:contenttwo                   0.06434    0.09680 164.69771   0.665
+particledoch:at_issuenessnai             -0.01716    0.09646 233.59241  -0.178
+contenttwo:at_issuenessnai                0.19146    0.10941 113.81000   1.750
+particledoch:contenttwo:at_issuenessnai  -0.26042    0.14773 142.65999  -1.763
+                                        Pr(>|t|)    
+(Intercept)                              < 2e-16 ***
+particledoch                            3.04e-06 ***
+contenttwo                                0.4791    
+at_issuenessnai                         2.18e-05 ***
+particledoch:contenttwo                   0.5072    
+particledoch:at_issuenessnai              0.8590    
+contenttwo:at_issuenessnai                0.0828 .  
+particledoch:contenttwo:at_issuenessnai   0.0801 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) prtcld cntntt at_ssn prtcl: prtc:_ cntn:_
+particledch -0.472                                          
+contenttwo  -0.414  0.455                                   
+at_issunssn -0.438  0.313  0.303                            
+prtcldch:cn  0.253 -0.658 -0.673 -0.186                     
+prtcldch:t_  0.278 -0.509 -0.213 -0.658  0.379              
+cntnttw:t_s  0.215 -0.211 -0.572 -0.629  0.434  0.477       
+prtcldch::_ -0.138  0.277  0.408  0.440 -0.604 -0.673 -0.753
