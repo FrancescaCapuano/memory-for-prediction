@@ -1,69 +1,76 @@
-# Ryu & Lewis (Fork)
+# LLM Attention and At-Issueness
 
-This repository is a **fork** of the code accompanying the paper by Ryu & Lewis (*2025*). The original repository contains scripts for generating psycholinguistic metrics, running models, and reproducing the paper's figures.
+This fork of the Ryu & Lewis (2025) repository investigates whether LLM attention captures discourse salience and at-issueness in German sentences containing *aber* and *doch*, and whether it predicts human acceptability ratings.
 
-**Additions in this fork:** `psycholinguistic-phenomena/extract_metrics.py`, `psycholinguistic-phenomena/plot_attention_aber_doch.ipynb`, and `psycholinguistic-phenomena/plot_surprisal_aber_doch.ipynb`. These additions support an exploratory analysis of German sentences containing *aber* and *doch*. The original analyses and reproduction instructions are retained below.
+The primary hypotheses (H1–H4) are preregistered on AsPredicted (#331220). The primary design is `V0_human_original`; other stimulus variants and models are exploratory or robustness analyses.
 
-## Added analysis: *aber* vs. *doch*
+## Setup
 
-### Setup
-
-From the repository root, install the dependencies in a Python environment:
+From the repository root:
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+pip install pandas numpy scipy matplotlib openpyxl torch transformers
+Rscript -e 'install.packages(c("lme4", "lmerTest", "emmeans", "ggplot2"), repos="https://cloud.r-project.org")'
 ```
 
-The extraction script uses a Hugging Face causal language model. Its default is `dbmdz/german-gpt2`; the model is downloaded on first use. 
+The default model is `dbmdz/german-gpt2`. Metric extraction uses CUDA if available.
 
-### Input
+## Data
 
-Prepare a CSV file (for example, `psycholinguistic-phenomena/data/aber_doch_prepared.csv`) containing at least:
+Paths below are relative to `psycholinguistic-phenomena/`.
 
-| Column | Description |
-| --- | --- |
-| `sentence` | Full input text supplied to the language model. |
-| `critical_token` | Critical word or exact text span within `sentence` (e.g., `doch` or `aber`). It must occur exactly once in the sentence. |
+- `data/raw/aber_doch_design_variants/`: stimulus CSVs and original V0 Excel workbook (`items_gesamt_exp aber_doch_Listenverteilung.xlsx`).
+- `data/raw/human_data/data_filtered_huege_14_12_2026.csv`: human acceptability ratings (V0).
+- `data/preprocessed/aber_doch_design_variants/`: annotated stimuli.
+- `data/metrics/aber_doch_design_variants/<variant>/<model>/`: extracted `surprisal.csv`, `attention.csv` and `summary.csv`.
 
-Other columns are preserved in the output. The plotting notebooks are **specific to the *aber/doch* materials** and may require additional columns (in particular `statement` for identifying the first statement and its relative clause, and `item`/`condition` for some optional surprisal plots).
-
-### Extract metrics
+## Pipeline
 
 Run from the repository root:
 
 ```bash
-python3 psycholinguistic-phenomena/extract_metrics.py \
-  psycholinguistic-phenomena/data/aber_doch_prepared.csv
+cd psycholinguistic-phenomena
+python scripts/01_preprocessing.py
+python scripts/02_extract_metrics.py
 ```
 
-To choose another causal model or output directory:
+Preprocessing annotates the discourse regions, particle positions and disambiguation onset. Extraction computes token surprisal, attention entropy and attention allocation to at-issue (AI) and not-at-issue (NAI) content across model layers and heads.
+
+Both steps accept `--variant` to process a single design. Extraction also supports `--model`, `--device`, `--validate-only` and `--overwrite`.
+
+### Preregistered analyses
 
 ```bash
-python3 psycholinguistic-phenomena/extract_metrics.py \
-  psycholinguistic-phenomena/data/aber_doch_prepared.csv \
-  --model dbmdz/german-gpt2 \
-  --output-dir psycholinguistic-phenomena/results
+python scripts/03_analysis_H1_H2.py
+Rscript scripts/04_analysis_H3_H4.R
 ```
 
-The default output directory is `psycholinguistic-phenomena/results`, **relative to the current working directory**. Run the command from the repository root as shown.
+| Script | Analysis |
+| --- | --- |
+| `03_analysis_H1_H2.py` | H1: particle effect on attention entropy; H2: Particle × Discourse Region interaction in mean attention per token. Particle-free variants instead compare denial targets at the first post-slot word. Includes exploratory allocation comparisons. |
+| `04_analysis_H3_H4.R` | Tests whether attention entropy and target allocation explain human ratings beyond experimental factors (H3), and vice versa (H4). Uses V0 only. |
 
-The script produces:
+Results: `results/attention_analysis_H1_H2_revised/` and `results/human_acceptability_H3_H4/`.
 
-- `results/surprisal.csv` — surprisal (bits) for each model token, with character offsets and critical-subword labels.
-- `results/attention.csv` — attention from the **last model subword of the critical span** to each token preceding the span, separately by layer and head; includes raw and context-normalized weights.
-- `results/summary.csv` — critical-span surprisal and preceding-context attention entropy, separately by layer and head.
+### Exploratory analyses
 
-If the critical span contains multiple model subwords, surprisal is summed across them, but **attention is queried only from its last subword**. This version does not extract separate attention queries for every token of a multiword critical region.
+| Script | Analysis |
+| --- | --- |
+| `05_joint_attention.R` | Joint prediction of V0 ratings from entropy and target allocation; comparison of pronoun and particle query positions. |
+| `06_particle_presence.R` | Effect of adding *aber* or *doch* on attention at the next shared word, using matched particle-present and particle-free variants. |
+| `07_attention_timecourse.R` | Relative NAI attention preference for *aber* versus *doch* across annotated positions. |
+| `08_attention_surprisal.R` | Condition differences and joint associations of attention, surprisal and human ratings in V0. |
 
-### Plot results
+Run any exploratory script independently, e.g.:
 
-Open these notebooks in Jupyter or VS Code and run all cells:
+```bash
+Rscript scripts/05_joint_attention.R
+```
 
-1. `psycholinguistic-phenomena/plot_surprisal_aber_doch.ipynb` — critical-word surprisal, condition comparisons, within-item contrasts, and token-level surprisal profiles. Reads `results/surprisal.csv`.
-2. `psycholinguistic-phenomena/plot_attention_aber_doch.ipynb` — attention entropy at *aber/doch* (overall and by layer/head) and attention directed to the main versus embedded relative clause (overall and by layer/head). Reads `results/attention.csv`, `results/summary.csv`, and the input CSV.
+Scripts 03–08 require the extracted metrics but do not depend on one another. Only 04, 05 and 08 require human ratings; 06 and 07 require metrics from their respective stimulus variants. The R analyses use the model configured in `scripts/analysis_helpers.R`.
 
-For the attention notebook, the embedded clause is identified as the text **between the first two commas of the `statement` field**. The main clause comprises the remaining portions of that first statement. This rule is specific to the current stimuli and should be checked before applying it to other materials.
+Shared functions are defined in `analysis_helpers.R` and `exploratory_helpers.R`. Exploratory results are saved under `results/exploratory/`.
 
-**Interpretation:** These are descriptive model-internal metrics, not direct measures of human processing. Attention entropy is normalized over preceding-context tokens; clause attention can be reported as raw mass, mean per target token, or share of attention to the two clauses. Changing the model requires rerunning extraction before plotting.
+Attention metrics are candidate proxies for discourse salience, not direct measures of human processing.

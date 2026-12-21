@@ -2,6 +2,8 @@
 
 Offsets refer to 'sentence' (no speaker labels); end offsets are exclusive.
 Particle-absent b/d duplicates are collapsed, with source labels preserved.
+The original human experiment is read from the Items_gesamt sheet of
+items_gesamt_exp aber_doch_Listenverteilung.xlsx as V0_human_original.
 """
 from __future__ import annotations
 
@@ -14,7 +16,10 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 CONDITIONS = tuple(x + target + p for x in "xy" for target in "an" for p in "bd")
 # (particle present, first AI/NAI lexical divergence, one-based)
+ORIGINAL_VARIANT = "V0_human_original"
+ORIGINAL_WORKBOOK_STEM = "items_gesamt_exp aber_doch_Listenverteilung"
 DESIGNS = {
+    ORIGINAL_VARIANT: (True, 1),
     "V1_ohne_Partikel": (False, 1),
     "V2_ohne_Genushinweis": (True, 2),
     "V3_mit_wollen": (True, 4),
@@ -39,7 +44,10 @@ WORD = re.compile(r"\b\w+(?:[-'’]\w+)*\b", re.UNICODE)
 
 def variant_name(path: Path) -> str:
     # Also accepts download suffixes such as "(1)".
-    return re.sub(r"\(\d+\)$", "", path.stem).removeprefix("stimuli_")
+    stem = re.sub(r"\s*\(\d+\)$", "", path.stem)
+    if path.suffix.lower() == ".xlsx" and stem.casefold() == ORIGINAL_WORKBOOK_STEM.casefold():
+        return ORIGINAL_VARIANT
+    return stem.removeprefix("stimuli_")
 
 
 def words(text: str):
@@ -55,18 +63,41 @@ def first_divergence(left: str, right: str) -> int:
     raise ValueError(f"No differing word in denials: {left!r}, {right!r}")
 
 
+def particle_index(denial: str, expected: str, variant: str, label: str) -> int:
+    """Find the actual particle; indices are zero-based."""
+    dw = words(denial)
+    hits = [i for i, word in enumerate(dw) if word.group() in ("aber", "doch")]
+    if len(hits) != 1 or dw[hits[0]].group() != expected:
+        raise ValueError(f"{variant}: missing, wrong or ambiguous particle at {label}")
+    k = hits[0]
+    allowed = (2, 3) if variant == ORIGINAL_VARIANT else (2,)
+    if k not in allowed or k == 0 or k == len(dw) - 1:
+        expected_positions = ", ".join(str(i + 1) for i in allowed)
+        raise ValueError(f"{variant}: particle at word {k+1}, expected {expected_positions}, {label}")
+    return k
+
+
 def preprocess_stimuli(input_file: Path) -> pd.DataFrame:
     variant = variant_name(input_file)
     if variant not in DESIGNS:
         raise ValueError(f"Unknown design variant: {variant}")
     present, divergence = DESIGNS[variant]
 
-    raw = pd.read_csv(input_file, sep=";", encoding="utf-8-sig")
+    if input_file.suffix.lower() == ".xlsx":
+        if variant != ORIGINAL_VARIANT:
+            raise ValueError(f"Unexpected workbook: {input_file}")
+        # Full list assignments (A-H) in Items_gesamt match the human data.
+        # The 192 aber/doch rows are selected below; other experiments are excluded.
+        raw = pd.read_excel(input_file, sheet_name="Items_gesamt", engine="openpyxl")
+    else:
+        raw = pd.read_csv(input_file, sep=";", encoding="utf-8-sig")
     df = raw[raw["condition"].isin(CONDITIONS)].copy()
     if df.empty:
         raise ValueError(f"No experimental rows in {input_file}")
     df["item"] = df["item_number_original"]
-    df["list"] = df["list_partial"]
+    if variant != ORIGINAL_VARIANT:
+        df["list"] = df["list_partial"]  # existing variants use partial list IDs
+    # V0 keeps the actual full experimental list (A-H) from the workbook.
     for column in ("statement", "denial"):
         if df[column].isna().any():
             raise ValueError(f"Missing {column} in {input_file}")
@@ -97,11 +128,11 @@ def preprocess_stimuli(input_file: Path) -> pd.DataFrame:
                 if present:
                     # Only the particle itself may differ between b and d.
                     bw, dw = words(b), words(d)
-                    if len(bw) < 3 or len(dw) < 3:
-                        raise ValueError(f"{variant}: short denial in item {item}")
-                    if bw[2].group() != "aber" or dw[2].group() != "doch":
-                        raise ValueError(f"{variant}: expected particle at word 3, item {item}")
-                    replaced = b[:bw[2].start()] + "doch" + b[bw[2].end():]
+                    bi = particle_index(b, "aber", variant, f"{item}/{order}{target}b")
+                    di = particle_index(d, "doch", variant, f"{item}/{order}{target}d")
+                    if bi != di:
+                        raise ValueError(f"{variant}: b/d particle positions differ at item {item}")
+                    replaced = b[:bw[bi].start()] + "doch" + b[bw[bi].end():]
                     if replaced != d:
                         raise ValueError(f"{variant}: b/d denials differ beyond particle, item {item}")
                 elif b != d:
@@ -125,8 +156,9 @@ def preprocess_stimuli(input_file: Path) -> pd.DataFrame:
             raise ValueError(f"{variant}: short denial, item {item}/{condition}")
 
         particle = ("aber" if condition[-1] == "b" else "doch") if present else "none"
-        if present and dw[2].group() != particle:
-            raise ValueError(f"{variant}: unexpected particle, item {item}/{condition}")
+        # For V0 the particle can be word 3 OR word 4.
+        # All other particle-present versions retain the original fixed word 3.
+        particle_idx = particle_index(denial, particle, variant, f"{item}/{condition}") if present else None
         if not present and any(m.group().lower() in {"aber", "doch"} for m in dw):
             raise ValueError(f"{variant}: unexpected particle, item {item}/{condition}")
 
@@ -173,9 +205,9 @@ def preprocess_stimuli(input_file: Path) -> pd.DataFrame:
             "nai_end": nai_end,
         }
         region_positions = {
-            "pre_particle": 2,
-            "particle": 3 if present else None,
-            "post_particle": 4 if present else 3,
+            "pre_particle": particle_idx if present else 2,
+            "particle": particle_idx + 1 if present else None,
+            "post_particle": particle_idx + 2 if present else 3,
             "disambiguation_onset": divergence,
             "denial_end": len(dw),
         }
@@ -205,8 +237,18 @@ def main():
     parser.add_argument("--output-dir", type=Path,
                         default=ROOT / "data/preprocessed/aber_doch_design_variants")
     parser.add_argument("--variant", choices=DESIGNS, help="Process only this variant")
+    parser.add_argument("--original-workbook", type=Path,
+                        help="Optional path to the original V0 Excel workbook, if outside input-dir")
     args = parser.parse_args()
-    files = [p for p in sorted(args.input_dir.glob("stimuli_*.csv"))
+    candidates = list(args.input_dir.glob("stimuli_*.csv"))
+    candidates += [p for p in args.input_dir.glob("*.xlsx")
+                   if variant_name(p) == ORIGINAL_VARIANT]
+    if args.original_workbook:
+        if not args.original_workbook.is_file() or variant_name(args.original_workbook) != ORIGINAL_VARIANT:
+            parser.error("--original-workbook must be the original named workbook or stimuli_V0_human_original.xlsx")
+        candidates.append(args.original_workbook)
+    # A workbook supplied explicitly may already have been found by the directory scan.
+    files = [p for p in sorted(set(p.resolve() for p in candidates))
              if variant_name(p) in DESIGNS
              and (args.variant is None or variant_name(p) == args.variant)]
     if not files:
